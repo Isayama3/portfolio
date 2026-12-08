@@ -213,16 +213,16 @@
     "category": "Backend",
     "company": "7lsoft (Contract)",
     "image": "/projects/efatorh-mobile.png",
-    "summary": "ZATCA-compliant POS, accounting, and e-invoicing platform (web + Android) via 7lsoft — sales, expenses, tax returns, and reporting.",
-    "description": "eFatorh (إي فاتورة) is a point-of-sale, accounting, and ZATCA-compliant e-invoicing platform (web app + Google Play) for retail shops, supermarkets, pharmacies, and restaurants. I worked on the backend on contract via 7lsoft, supporting POS, invoicing, and reporting flows. Product and brand belong to 7lsoft; this entry reflects my contribution as a contractor.",
-    "technical": "Laravel multi-tenant backend services powering POS checkout, product catalogs, ZATCA-compliant e-invoicing, expense and revenue tracking, tax return generation, and financial reporting APIs consumed by the web dashboard and Android app.",
+    "summary": "ZATCA-compliant POS, accounting, and e-invoicing platform (web + Android) via 7lsoft — custom API modules and SaaS subscription integrations.",
+    "description": "eFatorh (إي فاتورة) is a point-of-sale, accounting, and ZATCA-compliant e-invoicing platform (web app + Google Play) for retail shops, supermarkets, pharmacies, and restaurants. I worked on the backend on contract via 7lsoft, building custom API modules and SaaS subscription integrations alongside POS, invoicing, and reporting flows. Product and brand belong to 7lsoft; this entry reflects my contribution as a contractor.",
+    "technical": "Built custom API modules and SaaS subscription integrations in Laravel within a multi-tenant backend powering POS checkout, product catalogs, ZATCA-compliant e-invoicing, expense and revenue tracking, tax return generation, and financial reporting APIs consumed by the web dashboard and Android app.",
     "stack": [
       "Laravel",
+      "APIs",
+      "SaaS",
       "E-invoicing",
       "ZATCA",
-      "POS",
-      "Multi-tenancy",
-      "APIs"
+      "POS"
     ],
     "links": {
       "live": "https://web.efatorh.com/",
