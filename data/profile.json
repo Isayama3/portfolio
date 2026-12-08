@@ -100,7 +100,9 @@
         "Cut hotel list and rate-fetch load time from ~2 minutes to ~10 seconds via caching, query, and API payload work.",
         "Sped up multi-supplier ingest, room mapping, and Meilisearch indexing from hours to seconds with async workers and streaming generators.",
         "Built a Strategy/Factory + DI integration layer for third-party hotel rates and content without rewriting core search/booking.",
-        "Shipped API V1 → V2 with parallel services and OpenAPI; tuned Horizon/Docker for lower peak CPU/memory and faster deploys."
+        "Shipped API V1 → V2 with parallel services and OpenAPI; tuned Horizon/Docker for lower peak CPU/memory and faster deploys.",
+        "Participated in designing the application schema and system architecture.",
+        "Built the service that fetches hotels from all over the world."
       ],
       "tags": ["Laravel", "Horizon", "Redis", "Meilisearch", "Docker", "Hotel APIs"],
       "kind": "work"
