@@ -7,7 +7,7 @@
     "company": "Mubdaa",
     "image": "/projects/fwazir-mobile.png",
     "summary": "Arabic riddles and trivia mobile game on Google Play — progressive levels, encyclopedia, daily quests, challenges, and offline play.",
-    "description": "Fawazir (فوازير وحلها) is an Arabic riddles and brain-teaser mobile game published on Google Play by Mubdaa. Designed for all age groups, it combines a structured levels journey, categorized riddles encyclopedia, daily quests, timed challenges, achievements, and an in-game rewards store with full offline support.",
+    "description": "Fawazir (فوازير وحلها) is an Arabic riddles and brain-teaser mobile game published on Google Play by Mubdaa. I worked on the app, which is designed for all age groups and combines a structured levels journey, categorized riddles encyclopedia, daily quests, timed challenges, achievements, and an in-game rewards store with full offline support.",
     "technical": "Features a progressive level map and chapter unlock system, categorized riddle & trivia library, daily quest tracking, achievement milestones, in-game currency/store flows, and local persistence for smooth offline gameplay on Android.",
     "stack": [
       "Android",
@@ -29,9 +29,9 @@
     "category": "Backend",
     "company": "Hojuzat",
     "image": "/projects/hojuzat-mobile.png",
-    "summary": "OTA travel platform backends powering the Hojuzat website and mobile app — search, booking, and supplier pricing.",
-    "description": "Hojuzat is an OTA travel & tourism product (website + Android app on Google Play). As a backend engineer on the team, I worked on the server side of search, content ingest, booking-related flows, and third-party supplier integrations that power live availability and pricing for web and mobile clients. I also participated in designing the application schema and system architecture, and built the service that fetches hotels from all over the world.",
-    "technical": "Designed a modular integration layer (Strategy/Factory + DI) so third-party hotel rates and content providers can be added without rewriting core search/booking logic — covering supplier inventory, booking, hotel/room mapping, and canonical content.\n\nLive availability and pricing ship via Laravel Reverb WebSockets, with short-polling fallback. Large hotel/geography datasets move through CSV streaming pipelines (generators + chunking). Horizon queues and scheduled jobs keep third-party content in sync. Redis caches materialized search data; PostgreSQL GiST indexes power geo queries. Docker and CI/CD support consistent deploys. APIs are consumed by the web product and the Hojuzat mobile app.",
+    "summary": "OTA travel platform backends powering the Hojuzat website and mobile app — schema & architecture design, global hotel ingestion, search, booking, and supplier pricing.",
+    "description": "Hojuzat is an OTA travel & tourism product (website + Android app on Google Play). As a backend engineer on the team, I designed the application database schema, participated in designing the system architecture, and built the hotel-fetching service that ingests hotels from all over the world — alongside search, booking flows, and third-party supplier integrations powering live availability and pricing for web and mobile clients.",
+    "technical": "Designed the core application database schema and participated in designing the overall backend architecture. Built the global hotel-fetching service to ingest and sync hotel inventory from providers all over the world, alongside a modular integration layer (Strategy/Factory + DI) so third-party hotel rates and content providers can be added without rewriting core search/booking logic — covering supplier inventory, booking, hotel/room mapping, and canonical content.\n\nLive availability and pricing ship via Laravel Reverb WebSockets, with short-polling fallback. Large hotel/geography datasets move through CSV streaming pipelines (generators + chunking). Horizon queues and scheduled jobs keep third-party content in sync. Redis caches materialized search data; PostgreSQL GiST indexes power geo queries. Docker and CI/CD support consistent deploys. APIs are consumed by the web product and the Hojuzat mobile app.",
     "stack": [
       "Laravel",
       "Reverb",
@@ -191,7 +191,7 @@
     "company": "7lsoft (Contract)",
     "image": "/projects/cardnet.png",
     "summary": "E-commerce backend for Cardnet (via 7lsoft, contract) — digital cards, electronics, and e-invoicing.",
-    "description": "Cardnet is a shopping app on Google Play for digital cards and electronics. Backend work — multi-tenant refactor and e-invoicing / payment processing — was delivered on contract via 7lsoft. Product and brand belong to the merchant; this entry reflects my contribution as a contractor.",
+    "description": "Cardnet is a shopping platform (web store + Google Play app) for digital cards and electronics. I worked on the backend on contract via 7lsoft, delivering multi-tenant refactoring, e-invoicing, and payment processing flows. Product and brand belong to the merchant; this entry reflects my contribution as a contractor.",
     "technical": "Laravel multi-tenant commerce services for listings, checkout-related flows, compliant e-invoicing hooks, and mobile API contracts consumed by the Cardnet Android app.",
     "stack": [
       "Laravel",
@@ -203,6 +203,30 @@
     "links": {
       "live": "https://cardnet.sa/ar",
       "play": "https://play.google.com/store/apps/details?id=sa.hl.cardnet&hl=en",
+      "repo": ""
+    }
+  },
+  {
+    "slug": "efatorh",
+    "title": "eFatorh — POS & E-Invoicing",
+    "year": "2023–2024",
+    "category": "Backend",
+    "company": "7lsoft (Contract)",
+    "image": "/projects/efatorh-mobile.png",
+    "summary": "ZATCA-compliant POS, accounting, and e-invoicing platform (web + Android) via 7lsoft — sales, expenses, tax returns, and reporting.",
+    "description": "eFatorh (إي فاتورة) is a point-of-sale, accounting, and ZATCA-compliant e-invoicing platform (web app + Google Play) for retail shops, supermarkets, pharmacies, and restaurants. I worked on the backend on contract via 7lsoft, supporting POS, invoicing, and reporting flows. Product and brand belong to 7lsoft; this entry reflects my contribution as a contractor.",
+    "technical": "Laravel multi-tenant backend services powering POS checkout, product catalogs, ZATCA-compliant e-invoicing, expense and revenue tracking, tax return generation, and financial reporting APIs consumed by the web dashboard and Android app.",
+    "stack": [
+      "Laravel",
+      "E-invoicing",
+      "ZATCA",
+      "POS",
+      "Multi-tenancy",
+      "APIs"
+    ],
+    "links": {
+      "live": "https://web.efatorh.com/",
+      "play": "https://play.google.com/store/apps/details?id=com.hlsoft.efatorh&hl=en",
       "repo": ""
     }
   },

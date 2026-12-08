@@ -96,7 +96,8 @@
       "years": "Dec 2024 – Present",
       "note": "OTA travel platform — search, rates, content, booking flows, and third-party hotel integrations.",
       "bullets": [
-        "Led backend system design, ticket breakdown, and code reviews across squads — SOLID and clean architecture.",
+        "Designed the core application database schema and participated in designing the backend system architecture — SOLID and clean architecture.",
+        "Built the global hotel-fetching service to ingest and sync hotel inventory from providers all over the world.",
         "Cut hotel list and rate-fetch load time from ~2 minutes to ~10 seconds via caching, query, and API payload work.",
         "Sped up multi-supplier ingest, room mapping, and Meilisearch indexing from hours to seconds with async workers and streaming generators.",
         "Built a Strategy/Factory + DI integration layer for third-party hotel rates and content without rewriting core search/booking.",
