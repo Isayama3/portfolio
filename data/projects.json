@@ -1,5 +1,28 @@
 [
   {
+    "slug": "fwazir",
+    "title": "Fawazir — Riddles & Trivia Game",
+    "year": "2026",
+    "category": "Mobile",
+    "company": "Mubdaa",
+    "image": "/projects/fwazir-mobile.png",
+    "summary": "Arabic riddles and trivia mobile game on Google Play — progressive levels, encyclopedia, daily quests, challenges, and offline play.",
+    "description": "Fawazir (فوازير وحلها) is an Arabic riddles and brain-teaser mobile game published on Google Play by Mubdaa. Designed for all age groups, it combines a structured levels journey, categorized riddles encyclopedia, daily quests, timed challenges, achievements, and an in-game rewards store with full offline support.",
+    "technical": "Features a progressive level map and chapter unlock system, categorized riddle & trivia library, daily quest tracking, achievement milestones, in-game currency/store flows, and local persistence for smooth offline gameplay on Android.",
+    "stack": [
+      "Android",
+      "Mobile",
+      "Offline-first",
+      "Gamification",
+      "Google Play"
+    ],
+    "links": {
+      "live": "",
+      "play": "https://play.google.com/store/apps/details?id=com.mubdaa.fwazir&hl=en",
+      "repo": ""
+    }
+  },
+  {
     "slug": "hojuzat",
     "title": "Hojuzat — Web & Mobile",
     "year": "2024–Present",
