@@ -57,6 +57,20 @@ function TechIcon({ slug }) {
   );
 }
 
+function AiNote({ text }) {
+  const [before, ...rest] = text.split("Wanas");
+  if (!rest.length) return <p className="hero-note">{text}</p>;
+  return (
+    <p className="hero-note">
+      {before}
+      <Link className="text-link" to="/work/wanas">
+        Wanas
+      </Link>
+      {rest.join("Wanas")}
+    </p>
+  );
+}
+
 function CardLink({ project, children }) {
   if (project.external) {
     return (
@@ -264,10 +278,10 @@ export default function Home({ profile }) {
           <Reveal delay={120}>
             <TypeLine phrases={profile.typedRoles} />
             <p className="hero-lead">{profile.intro}</p>
-            {profile.aiNote ? <p className="hero-note">{profile.aiNote}</p> : null}
+            {profile.aiNote ? <AiNote text={profile.aiNote} /> : null}
           </Reveal>
           <Reveal delay={160} className="hero-stack">
-            {["PHP", "Laravel", "Node.js", "Express", "Redis", "PostgreSQL", "Docker"].map((s) => (
+            {["Laravel", "PHP", "Node.js", "TypeScript", "PostgreSQL", "Redis", "Docker"].map((s) => (
               <span key={s} className="chip">
                 {s}
               </span>

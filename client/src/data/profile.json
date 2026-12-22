@@ -10,12 +10,12 @@
   ],
   "tagline": "Senior backend engineer building scalable APIs, queues and systems for real traffic.",
   "location": "Dokki, Giza, Egypt",
-  "availability": "Available for Projects",
+  "availability": "Open to Backend Roles",
   "cv": "/cv.pdf",
   "photo": "/images/profile.jpg",
   "phone": "+20 10 6643 6323",
   "intro": "Senior backend engineer building APIs, data pipelines, integrations and the infrastructure that keeps products fast and reliable.",
-  "aiNote": "I use AI tools day-to-day to enhance delivery speed and code quality.",
+  "aiNote": "Currently building Wanas on my own with AI coding agents and my own agentic workflow.",
   "about": "Senior backend engineer with 5 years of experience building APIs, search and third-party integrations for booking, ride-sharing, e-commerce and multi-tenant SaaS products. Works with Laravel, Node.js, TypeScript and PostgreSQL, with a focus on performance, queues and real-time features.",
   "aboutPillars": [
     {
