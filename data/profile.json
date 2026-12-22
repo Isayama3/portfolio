@@ -71,49 +71,9 @@
       "label": "Integrations"
     }
   ],
-  "techStack": [
-    {
-      "name": "PHP",
-      "icon": "php"
-    },
-    {
-      "name": "TypeScript",
-      "icon": "typescript"
-    },
-    {
-      "name": "JavaScript",
-      "icon": "javascript"
-    },
-    {
-      "name": "Python",
-      "icon": "python"
-    },
-    {
-      "name": "Go",
-      "icon": "go"
-    },
-    {
-      "name": "C#",
-      "icon": ""
-    },
-    {
-      "name": "SQL",
-      "icon": ""
-    },
-    {
-      "name": "Bash",
-      "icon": "gnubash"
-    },
+  "techCore": [
     {
       "name": "Laravel",
-      "icon": "laravel"
-    },
-    {
-      "name": "Laravel Octane",
-      "icon": "laravel"
-    },
-    {
-      "name": "Laravel Scout",
       "icon": "laravel"
     },
     {
@@ -121,148 +81,105 @@
       "icon": "nodedotjs"
     },
     {
-      "name": "Express",
-      "icon": "express"
+      "name": "TypeScript",
+      "icon": "typescript"
     },
     {
-      "name": "Strapi",
-      "icon": "strapi"
-    },
-    {
-      "name": "Filament",
-      "icon": ""
+      "name": "PHP",
+      "icon": "php"
     },
     {
       "name": "PostgreSQL",
       "icon": "postgresql"
     },
     {
-      "name": "MySQL",
-      "icon": "mysql"
-    },
-    {
-      "name": "MongoDB",
-      "icon": "mongodb"
-    },
-    {
       "name": "Redis",
       "icon": "redis"
-    },
-    {
-      "name": "Meilisearch",
-      "icon": "meilisearch"
-    },
-    {
-      "name": "Elasticsearch",
-      "icon": "elasticsearch"
     },
     {
       "name": "RabbitMQ",
       "icon": "rabbitmq"
     },
     {
-      "name": "Laravel Horizon",
-      "icon": "laravel"
-    },
-    {
-      "name": "Redis Pub/Sub",
-      "icon": "redis"
-    },
-    {
-      "name": "WebSockets",
-      "icon": ""
-    },
-    {
-      "name": "Laravel Reverb",
-      "icon": "laravel"
-    },
-    {
       "name": "Docker",
       "icon": "docker"
+    }
+  ],
+  "techGroups": [
+    {
+      "title": "Languages",
+      "items": [
+        "JavaScript",
+        "Python",
+        "Go",
+        "C#",
+        "SQL",
+        "Bash"
+      ]
     },
     {
-      "name": "Kubernetes",
-      "icon": "kubernetes"
+      "title": "Frameworks",
+      "items": [
+        "Express.js",
+        "Strapi",
+        "Filament",
+        "Laravel Octane",
+        "Laravel Scout"
+      ]
     },
     {
-      "name": "Helm",
-      "icon": "helm"
+      "title": "Databases & Search",
+      "items": [
+        "MySQL",
+        "MongoDB",
+        "Meilisearch",
+        "Elasticsearch"
+      ]
     },
     {
-      "name": "GitHub Actions",
-      "icon": "githubactions"
+      "title": "Queues & Real-time",
+      "items": [
+        "Laravel Horizon",
+        "Redis Pub/Sub",
+        "WebSockets",
+        "Laravel Reverb"
+      ]
     },
     {
-      "name": "GitLab CI",
-      "icon": "gitlab"
+      "title": "DevOps",
+      "items": [
+        "Kubernetes",
+        "Helm",
+        "GitHub Actions",
+        "GitLab CI",
+        "Git",
+        "GCP",
+        "Grafana"
+      ]
     },
     {
-      "name": "Git",
-      "icon": "git"
+      "title": "Testing",
+      "items": [
+        "Pest",
+        "PHPUnit",
+        "Postman",
+        "Stress testing"
+      ]
     },
     {
-      "name": "GCP",
-      "icon": "googlecloud"
-    },
-    {
-      "name": "Grafana",
-      "icon": "grafana"
-    },
-    {
-      "name": "Pest",
-      "icon": ""
-    },
-    {
-      "name": "PHPUnit",
-      "icon": ""
-    },
-    {
-      "name": "Postman",
-      "icon": "postman"
-    },
-    {
-      "name": "Stress testing",
-      "icon": ""
-    },
-    {
-      "name": "Stripe",
-      "icon": "stripe"
-    },
-    {
-      "name": "PayTabs",
-      "icon": ""
-    },
-    {
-      "name": "PayFort",
-      "icon": ""
-    },
-    {
-      "name": "Paymob",
-      "icon": ""
-    },
-    {
-      "name": "Tabby",
-      "icon": ""
-    },
-    {
-      "name": "Tamara",
-      "icon": ""
-    },
-    {
-      "name": "Zoho Books",
-      "icon": "zoho"
-    },
-    {
-      "name": "Hotel APIs",
-      "icon": ""
-    },
-    {
-      "name": "Uber H3",
-      "icon": "uber"
-    },
-    {
-      "name": "GIS APIs",
-      "icon": ""
+      "title": "Integrations",
+      "items": [
+        "Stripe",
+        "PayTabs",
+        "PayFort",
+        "Paymob",
+        "Tabby",
+        "Tamara",
+        "Zoho Books",
+        "Hotel APIs",
+        "Uber H3",
+        "GIS APIs"
+      ]
     }
   ],
   "services": [

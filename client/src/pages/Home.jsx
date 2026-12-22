@@ -35,7 +35,7 @@ function LightRail({ className = "", children }) {
   );
 }
 
-function TechIcon({ slug, name }) {
+function TechIcon({ slug }) {
   const [failed, setFailed] = useState(false);
   // Express (and a few others) ship black marks — force light on dark tiles.
   const darkMarks = new Set(["express"]);
@@ -45,14 +45,7 @@ function TechIcon({ slug, name }) {
   };
   const color = darkMarks.has(slug) ? "ffffff" : "";
   const src = overrides[slug] || `https://cdn.simpleicons.org/${slug}${color ? `/${color}` : ""}`;
-  const initials = name
-    .split(/[\s/]+/)
-    .map((w) => w[0])
-    .join("")
-    .slice(0, 2);
-  if (failed || !slug) {
-    return <span className="tech-fallback">{initials}</span>;
-  }
+  if (failed || !slug) return null;
   return (
     <img
       className="tech-icon"
@@ -428,18 +421,28 @@ export default function Home({ profile }) {
               </svg>
             </span>
           </div>
-          <ul className="tech-grid">
-            {(profile.techStack || []).map((item) => (
+          <ul className="tech-core">
+            {(profile.techCore || []).map((item) => (
               <li key={item.name} className="tech-tile">
-                <TechIcon slug={item.icon} name={item.name} />
+                <TechIcon slug={item.icon} />
                 <span className="tech-name">{item.name}</span>
               </li>
             ))}
-            <li className="tech-tile tech-tile-more" aria-hidden="true">
-              <span className="tech-more-mark">+</span>
-              <span className="tech-name">and more</span>
-            </li>
           </ul>
+          <div className="tech-groups">
+            {(profile.techGroups || []).map((group) => (
+              <div key={group.title} className="tech-group">
+                <h4 className="tech-group-title">{group.title}</h4>
+                <ul className="tech-chips">
+                  {group.items.map((item) => (
+                    <li key={item} className="tech-chip">
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
         </Reveal>
       </section>
 
