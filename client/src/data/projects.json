@@ -235,10 +235,10 @@
     "title": "Jiovaniaff SaaS & commerce",
     "year": "2021–2023",
     "category": "Backend",
-    "company": "Nullisues International",
+    "company": "Nullissues International",
     "image": "/projects/jiovaniaff.png",
-    "summary": "Affiliate SaaS v2 and e-commerce apps (Kayan, Jiovaniaff v1, Egygomla) at Nullisues.",
-    "description": "At Nullisues International I led backend work for Jiovaniaff SaaS v2 (affiliate) and e-commerce apps including Kayan, Jiovaniaff v1, and Egygomla.",
+    "summary": "Affiliate SaaS v2 and e-commerce apps (Kayan, Jiovaniaff v1, Egygomla) at Nullissues.",
+    "description": "At Nullissues International I led backend work for Jiovaniaff SaaS v2 (affiliate) and e-commerce apps including Kayan, Jiovaniaff v1, and Egygomla.",
     "technical": "Multi-tenant Laravel (custom HMVC) with Redis caching/queues, Docker, and Laravel Octane. Optimized APIs for React/Flutter with raw SQL over Eloquent; State pattern for order workflows. Real-time features via Ratchet WebSockets on PostgreSQL.",
     "stack": [
       "Laravel",
