@@ -1,21 +1,22 @@
 [
   {
     "slug": "wanas",
-    "title": "Wanas: Women's Health App",
+    "title": "Wanas: Women's Health Platform",
     "year": "2026",
     "category": "Solo project",
     "company": "",
     "image": "/projects/wanas.png",
     "featured": true,
     "badge": "Solo project",
-    "summary": "Arabic women's health and motherhood app that I planned, designed and built on my own, with help from AI coding tools: mobile app, API, admin dashboard and CI/CD.",
-    "description": "Wanas (ونس) is an Arabic-first app for women's health and motherhood, written in Egyptian Arabic. It covers cycle tracking, a community and health articles. I'm the only person on it, from product scope to CI/CD, and I build it with help from AI coding tools.",
-    "technical": "Laravel API with queues, scheduler and mail. Flutter mobile app in Arabic (RTL) with one design system. Filament admin dashboard for managing content. GitHub Actions pipeline that runs Pint, Larastan and Pest.",
+    "summary": "Arabic women's health platform that I planned, designed and built on my own, with help from AI coding tools: an app for mothers, an app for doctors, a clinic dashboard, an admin dashboard, the API and CI/CD.",
+    "description": "Wanas (ونس) is an Arabic-first platform for women's health and motherhood, written in Egyptian Arabic. The mothers' app covers cycle tracking, pregnancy, a community and health articles. Doctors and clinics get their own app and a clinic dashboard for prescriptions, medical records, follow-up cards and consultations. I'm the only person on it, from product scope to CI/CD, and I build it with help from AI coding tools.",
+    "technical": "Laravel API with queues, scheduler and mail. Doctors can dictate a prescription by voice; Gemini turns it into a structured draft that the doctor reviews. Two Flutter apps in Arabic (RTL), one for mothers and one for doctors, with one design system. Two Filament dashboards: an admin panel for content and moderation, and a clinic portal. GitHub Actions pipeline that runs Pint, Larastan and Pest.",
     "stack": [
       "Laravel",
       "Flutter",
       "Filament",
       "GitHub Actions",
+      "Gemini",
       "Pest",
       "Larastan"
     ],
