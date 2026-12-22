@@ -167,6 +167,16 @@
       ]
     },
     {
+      "title": "AI Development",
+      "items": [
+        "Claude Code",
+        "Cursor",
+        "Agentic workflows",
+        "AI code review",
+        "MCP"
+      ]
+    },
+    {
       "title": "Integrations",
       "items": [
         "Stripe",
@@ -224,6 +234,26 @@
     }
   ],
   "experience": [
+    {
+      "org": "Wanas (solo project)",
+      "meta": "Arabic women's health platform · wanas.me",
+      "title": "Product Engineer",
+      "years": "Aug 2026 – Present",
+      "note": "Arabic women's health platform, built solo with AI coding agents.",
+      "bullets": [
+        "Designed an agentic workflow for AI coding agents (planning, build, code review, docs, safety checks) and used it to build the product.",
+        "Built the Laravel API, Flutter apps and Filament dashboards with AI agents, reviewing the code and testing each feature myself.",
+        "Acted as product engineer: set the first release scope (cycle tracking, community, articles) and moved the rest to later phases.",
+        "Built GitHub Actions CI/CD that runs Pint, Larastan (level 8) and Pest on two PHP versions and deploys the backend."
+      ],
+      "tags": [
+        "Laravel",
+        "Flutter",
+        "Filament",
+        "AI agents"
+      ],
+      "kind": "work"
+    },
     {
       "org": "Hojuzat",
       "meta": "Hotel booking platform · Full-time / Hybrid · Dokki, Egypt · Hojuzat.com",

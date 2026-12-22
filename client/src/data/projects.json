@@ -2,15 +2,15 @@
   {
     "slug": "wanas",
     "title": "Wanas: Women's Health Platform",
-    "year": "2026",
+    "year": "Aug 2026 – Present",
     "category": "Solo project",
     "company": "",
     "image": "/projects/wanas.png",
     "featured": true,
     "badge": "Solo project",
     "summary": "Arabic women's health platform that I planned, designed and built on my own, with help from AI coding tools: an app for mothers, an app for doctors, a clinic dashboard, an admin dashboard, the API and CI/CD.",
-    "description": "Wanas (ونس) is an Arabic-first platform for women's health and motherhood, written in Egyptian Arabic. The mothers' app covers cycle tracking, pregnancy, a community and health articles. Doctors and clinics get their own app and a clinic dashboard for prescriptions, medical records, follow-up cards and consultations. I'm the only person on it, from product scope to CI/CD, and I build it with help from AI coding tools.",
-    "technical": "Laravel API with queues, scheduler and mail. Doctors can dictate a prescription by voice; Gemini turns it into a structured draft that the doctor reviews. Two Flutter apps in Arabic (RTL), one for mothers and one for doctors, with one design system. Two Filament dashboards: an admin panel for content and moderation, and a clinic portal. GitHub Actions pipeline that runs Pint, Larastan and Pest.",
+    "description": "Wanas (ونس) is an Arabic-first platform for women's health and motherhood, written in Egyptian Arabic. The mothers' app covers cycle tracking, pregnancy, a community and health articles. Doctors and clinics get their own app and a clinic dashboard for prescriptions, medical records, follow-up cards and consultations.\n\nI'm the only person on it and work as its product engineer: I set the first release scope (cycle tracking, community and articles) and moved the rest to later phases. I build it with AI coding agents through an agentic workflow I designed, and I review the code and test each feature myself.",
+    "technical": "Laravel API with queues, scheduler and mail. Doctors can dictate a prescription by voice; Gemini turns it into a structured draft that the doctor reviews. Two Flutter apps in Arabic (RTL), one for mothers and one for doctors, with one design system. Two Filament dashboards: an admin panel for content and moderation, and a clinic portal. GitHub Actions pipeline that runs Pint, Larastan (level 8) and Pest on PHP 8.4 and 8.5, and deploys the backend.",
     "stack": [
       "Laravel",
       "Flutter",
