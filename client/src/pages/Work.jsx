@@ -68,9 +68,9 @@ export default function Work() {
         <span>{project.title}</span>
       </p>
 
-      {project.image && (
+      {(project.pageImage || project.image) && (
         <div className="project-hero-image">
-          <img src={project.image} alt={project.title} />
+          <img src={project.pageImage || project.image} alt={project.title} />
         </div>
       )}
 

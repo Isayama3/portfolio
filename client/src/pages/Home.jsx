@@ -488,7 +488,11 @@ export default function Home({ profile }) {
         </Reveal>
         <div className="project-grid">
           {projects.map((project, i) => (
-            <Reveal key={project.slug} delay={i * 40} className="project-card">
+            <Reveal
+              key={project.slug}
+              delay={i * 40}
+              className={`project-card${project.featured ? " featured" : ""}`}
+            >
               <CardLink project={project}>
                 <div className="project-thumb">
                   {project.image ? (
@@ -497,6 +501,7 @@ export default function Home({ profile }) {
                     <span aria-hidden="true">{project.title.slice(0, 1)}</span>
                   )}
                 </div>
+                {project.badge && <span className="project-badge">{project.badge}</span>}
                 <h3>{project.title}</h3>
                 <p>{project.summary}</p>
                 <div className="chip-row">

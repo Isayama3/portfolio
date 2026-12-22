@@ -1,24 +1,27 @@
 [
   {
-    "slug": "fwazir",
-    "title": "Fawazir: Riddles & Trivia Game",
+    "slug": "wanas",
+    "title": "Wanas: Women's Health App",
     "year": "2026",
-    "category": "Mobile",
-    "company": "Mubdaa",
-    "image": "/projects/fwazir-mobile.png",
-    "summary": "Arabic riddles and trivia mobile game on Google Play: progressive levels, encyclopedia, daily quests, challenges and offline play.",
-    "description": "Fawazir (فوازير وحلها) is an Arabic riddles and brain-teaser mobile game published on Google Play by Mubdaa. I worked on the app, which is designed for all age groups and combines a structured levels journey, categorized riddles encyclopedia, daily quests, timed challenges, achievements, and an in-game rewards store with full offline support.",
-    "technical": "Features a progressive level map and chapter unlock system, categorized riddle & trivia library, daily quest tracking, achievement milestones, in-game currency/store flows, and local persistence for smooth offline gameplay on Android.",
+    "category": "Solo project",
+    "company": "",
+    "image": "/projects/wanas.png",
+    "featured": true,
+    "badge": "Solo project",
+    "summary": "Arabic women's health and motherhood app that I planned, designed and built on my own, with help from AI coding tools: mobile app, API, admin dashboard and CI/CD.",
+    "description": "Wanas (ونس) is an Arabic-first app for women's health and motherhood, written in Egyptian Arabic. It covers cycle tracking, a community and health articles. I'm the only person on it, from product scope to CI/CD, and I build it with help from AI coding tools.",
+    "technical": "Laravel API with queues, scheduler and mail. Flutter mobile app in Arabic (RTL) with one design system. Filament admin dashboard for managing content. GitHub Actions pipeline that runs Pint, Larastan and Pest.",
     "stack": [
-      "Android",
-      "Mobile",
-      "Offline-first",
-      "Gamification",
-      "Google Play"
+      "Laravel",
+      "Flutter",
+      "Filament",
+      "GitHub Actions",
+      "Pest",
+      "Larastan"
     ],
     "links": {
-      "live": "",
-      "play": "https://play.google.com/store/apps/details?id=com.mubdaa.fwazir&hl=en",
+      "live": "https://wanas.me",
+      "play": "",
       "repo": ""
     }
   },
@@ -45,6 +48,53 @@
     "links": {
       "live": "https://hojuzat.com",
       "play": "https://play.google.com/store/apps/details?id=com.hojuzat.offers&hl=en",
+      "repo": ""
+    }
+  },
+  {
+    "slug": "agentic-workflow",
+    "title": "Agentic Workflow",
+    "year": "2026",
+    "category": "Tooling",
+    "company": "",
+    "image": "/projects/agentic-workflow.png",
+    "pageImage": "/projects/agentic-workflow-diagram.jpg",
+    "summary": "Rules, subagents, skills and safety hooks that let AI coding tools build each feature through one planned and reviewed workflow. I used it to build Wanas.",
+    "description": "Agentic Workflow is a starter workspace for building software with AI coding tools from one source of truth: the same rules file is shared by Claude Code, Codex, Cursor and Antigravity. I designed the workflow and its steps. The skill files were written with AI help and reviewed by me.",
+    "technical": "Every feature goes through five phases. A read-only planner writes a plan and waits for approval. The build stays inside the approved scope on a feature branch. Targeted tests and independent code and UI reviewer subagents check the work. A docs checker keeps the project map up to date, and lessons from each feature feed the next plan.\n\nPreToolUse hooks in safety-guard.py block destructive database commands, risky git commands, reading .env files and unscoped full test suites, and ask before commits and pushes. The repo bundles 17 skills for planning, Laravel, React, mobile UI and testing. 15 of them come from open-source projects and are credited with their licenses.",
+    "stack": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Subagents",
+      "Python"
+    ],
+    "links": {
+      "live": "",
+      "play": "",
+      "repo": "https://github.com/Isayama3/Agentic-Workflow"
+    }
+  },
+  {
+    "slug": "fwazir",
+    "title": "Fawazir: Riddles & Trivia Game",
+    "year": "2026",
+    "category": "Mobile",
+    "company": "Mubdaa",
+    "image": "/projects/fwazir-mobile.png",
+    "summary": "Arabic riddles and trivia mobile game on Google Play: progressive levels, encyclopedia, daily quests, challenges and offline play.",
+    "description": "Fawazir (فوازير وحلها) is an Arabic riddles and brain-teaser mobile game published on Google Play by Mubdaa. I worked on the app, which is designed for all age groups and combines a structured levels journey, categorized riddles encyclopedia, daily quests, timed challenges, achievements, and an in-game rewards store with full offline support.",
+    "technical": "Features a progressive level map and chapter unlock system, categorized riddle & trivia library, daily quest tracking, achievement milestones, in-game currency/store flows, and local persistence for smooth offline gameplay on Android.",
+    "stack": [
+      "Android",
+      "Mobile",
+      "Offline-first",
+      "Gamification",
+      "Google Play"
+    ],
+    "links": {
+      "live": "",
+      "play": "https://play.google.com/store/apps/details?id=com.mubdaa.fwazir&hl=en",
       "repo": ""
     }
   },
@@ -251,98 +301,6 @@
       "live": "",
       "play": "",
       "repo": ""
-    }
-  },
-  {
-    "slug": "wanas",
-    "title": "Wanas",
-    "year": "2026",
-    "category": "DevOps",
-    "company": "",
-    "image": "",
-    "summary": "Deployed the project and built its GitHub Actions CI/CD (Pint, Larastan, Pest).",
-    "description": "Deployed the project and built its GitHub Actions CI/CD (Pint, Larastan, Pest).",
-    "technical": "",
-    "stack": [
-      "GitHub Actions",
-      "CI/CD",
-      "Pint",
-      "Larastan",
-      "Pest"
-    ],
-    "external": "https://wanas.me",
-    "links": {
-      "live": "https://wanas.me",
-      "play": "",
-      "repo": ""
-    }
-  },
-  {
-    "slug": "social-app",
-    "title": "Social App",
-    "year": "2023",
-    "category": "Backend",
-    "company": "",
-    "image": "",
-    "summary": "Node.js, TypeScript and Express REST API with MongoDB and JWT auth.",
-    "description": "Node.js, TypeScript and Express REST API with MongoDB and JWT auth.",
-    "technical": "",
-    "stack": [
-      "Node.js",
-      "TypeScript",
-      "Express",
-      "MongoDB",
-      "JWT"
-    ],
-    "external": "https://github.com/Isayama3/social-app",
-    "links": {
-      "live": "",
-      "play": "",
-      "repo": "https://github.com/Isayama3/social-app"
-    }
-  },
-  {
-    "slug": "h3-hexagon-generator",
-    "title": "H3 Hexagon Generator",
-    "year": "2026",
-    "category": "Tooling",
-    "company": "",
-    "image": "",
-    "summary": "Python CLI that covers countries and cities with H3 hexagons.",
-    "description": "Python CLI that covers countries and cities with H3 hexagons.",
-    "technical": "",
-    "stack": [
-      "Python",
-      "Uber H3",
-      "CLI"
-    ],
-    "external": "https://github.com/Isayama3/h3-hexagon-generator",
-    "links": {
-      "live": "",
-      "play": "",
-      "repo": "https://github.com/Isayama3/h3-hexagon-generator"
-    }
-  },
-  {
-    "slug": "agentic-workflow",
-    "title": "Agentic Workflow",
-    "year": "2026",
-    "category": "Tooling",
-    "company": "",
-    "image": "",
-    "summary": "Rules and review agents for AI coding tools, used to build Wanas.",
-    "description": "Rules and review agents for AI coding tools, used to build Wanas.",
-    "technical": "",
-    "stack": [
-      "AI coding tools",
-      "Review agents",
-      "Rules"
-    ],
-    "external": "https://github.com/Isayama3/Agentic-Workflow",
-    "links": {
-      "live": "",
-      "play": "",
-      "repo": "https://github.com/Isayama3/Agentic-Workflow"
     }
   }
 ]
