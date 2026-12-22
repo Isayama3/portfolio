@@ -272,7 +272,7 @@ function SiteHeader({ brand, links }) {
                 CV
               </a>
             </div>
-            <p className="nav-sheet-tag">Software engineer · backend focus</p>
+            <p className="nav-sheet-tag">Senior Backend Engineer</p>
           </div>
         </div>
       </div>

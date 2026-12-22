@@ -1,12 +1,12 @@
 [
   {
     "slug": "fwazir",
-    "title": "Fawazir — Riddles & Trivia Game",
+    "title": "Fawazir: Riddles & Trivia Game",
     "year": "2026",
     "category": "Mobile",
     "company": "Mubdaa",
     "image": "/projects/fwazir-mobile.png",
-    "summary": "Arabic riddles and trivia mobile game on Google Play — progressive levels, encyclopedia, daily quests, challenges, and offline play.",
+    "summary": "Arabic riddles and trivia mobile game on Google Play: progressive levels, encyclopedia, daily quests, challenges and offline play.",
     "description": "Fawazir (فوازير وحلها) is an Arabic riddles and brain-teaser mobile game published on Google Play by Mubdaa. I worked on the app, which is designed for all age groups and combines a structured levels journey, categorized riddles encyclopedia, daily quests, timed challenges, achievements, and an in-game rewards store with full offline support.",
     "technical": "Features a progressive level map and chapter unlock system, categorized riddle & trivia library, daily quest tracking, achievement milestones, in-game currency/store flows, and local persistence for smooth offline gameplay on Android.",
     "stack": [
@@ -24,22 +24,22 @@
   },
   {
     "slug": "hojuzat",
-    "title": "Hojuzat — Web & Mobile",
-    "year": "2024–Present",
+    "title": "Hojuzat: Web & Mobile",
+    "year": "Dec 2024 – Dec 2026",
     "category": "Backend",
     "company": "Hojuzat",
     "image": "/projects/hojuzat-mobile.png",
-    "summary": "OTA travel platform backends powering the Hojuzat website and mobile app — schema & architecture design, global hotel ingestion, search, booking, and supplier pricing.",
-    "description": "Hojuzat is an OTA travel & tourism product (website + Android app on Google Play). As a backend engineer on the team, I designed the application database schema, participated in designing the system architecture, and built the hotel-fetching service that ingests hotels from all over the world — alongside search, booking flows, and third-party supplier integrations powering live availability and pricing for web and mobile clients.",
-    "technical": "Designed the core application database schema and participated in designing the overall backend architecture. Built the global hotel-fetching service to ingest and sync hotel inventory from providers all over the world, alongside a modular integration layer (Strategy/Factory + DI) so third-party hotel rates and content providers can be added without rewriting core search/booking logic — covering supplier inventory, booking, hotel/room mapping, and canonical content.\n\nLive availability and pricing ship via Laravel Reverb WebSockets, with short-polling fallback. Large hotel/geography datasets move through CSV streaming pipelines (generators + chunking). Horizon queues and scheduled jobs keep third-party content in sync. Redis caches materialized search data; PostgreSQL GiST indexes power geo queries. Docker and CI/CD support consistent deploys. APIs are consumed by the web product and the Hojuzat mobile app.",
+    "summary": "Hotel booking platform (website and Android app). I built the hotel import and the search work, and integrated third-party hotel APIs.",
+    "description": "Hojuzat is a hotel booking platform with a website and an Android app on Google Play. As a backend engineer on the team, I built the hotel import and the search work, and integrated third-party hotel APIs that provide live rates and hotel content for the web and mobile clients.",
+    "technical": "Search uses HTTP pooling, caching and SQL tuning, and sends results live in chunks with Redis Pub/Sub and WebSockets (Laravel Reverb). Meilisearch handles fuzzy text search, relevance ranking and hotel list filters (facets).\n\nThe hotel import has three layers (fetch, transform, store) and runs on RabbitMQ with HTTP pooling, chunking and CSV COPY. Hotel APIs plug in through a supplier layer built with Strategy and Factory patterns. City and country polygons built with Python and Uber H3 let the app fetch hotels by area. REST API V2 runs alongside V1 with OpenAPI docs.",
     "stack": [
       "Laravel",
-      "Reverb",
-      "Horizon",
-      "Redis",
       "PostgreSQL",
-      "Docker",
+      "Redis",
+      "RabbitMQ",
       "Meilisearch",
+      "Reverb",
+      "Uber H3",
       "Hotel APIs"
     ],
     "links": {
@@ -50,12 +50,12 @@
   },
   {
     "slug": "eot",
-    "title": "EOT — Group Game Platform",
-    "year": "Jan 2024 – Apr 2026",
+    "title": "EOT: Group Game Platform",
+    "year": "Jan 2026 – Apr 2026",
     "category": "Backend",
     "company": "Neotrick",
     "image": "/projects/eot.png",
-    "summary": "Backend team work at Neotrick for EOT — Arabic group/party game sessions, teams, categories, and credits (iOS & Android).",
+    "summary": "Backend team work at Neotrick for EOT: Arabic group/party game sessions, teams, categories and credits (iOS & Android).",
     "description": "EOT (eot.com.sa) is a Saudi Arabic social/group game product (marketing site + App Store & Google Play). While at Neotrick I was part of the backend team building APIs for session lifecycle, teams, category packs, history, and session credits. Product and brand belong to EOT; this entry reflects my contribution on the Neotrick delivery team.",
     "technical": "Contributed RESTful APIs for session creation/settings, team membership, game category catalogs, session history, and credit/balance flows for mobile clients. Auth, validation, and data models keep multi-player session state consistent across devices.",
     "stack": [
@@ -73,12 +73,12 @@
   },
   {
     "slug": "kkf-careers",
-    "title": "King Khalid Foundation — Careers",
-    "year": "Jan 2024 – Apr 2026",
+    "title": "King Khalid Foundation: Careers",
+    "year": "Jan 2026 – Apr 2026",
     "category": "Backend",
     "company": "Neotrick",
     "image": "/projects/kkf-careers.png",
-    "summary": "Backend team work at Neotrick for King Khalid Foundation careers portal — jobs, applications, and foundation web services.",
+    "summary": "Backend team work at Neotrick for the King Khalid Foundation careers portal: jobs, applications and foundation web services.",
     "description": "King Khalid Foundation careers (careers.kkf.org.sa) is the foundation’s hiring and careers surface within the broader KKF digital presence. At Neotrick I was part of the backend team supporting careers/job flows and related APIs for the foundation’s web products. Product and brand belong to King Khalid Foundation; this entry reflects my role on the Neotrick team.",
     "technical": "Contributed server-side APIs and integrations for careers listings, applicant flows, and content-backed foundation pages consumed by the Arabic/English web clients. Focused on reliable CRUD, validation, and admin-facing data for hiring content.",
     "stack": [
@@ -101,9 +101,9 @@
     "category": "Backend",
     "company": "MMB Technology",
     "image": "/projects/car-spot-mobile.png",
-    "summary": "Automotive marketplace backend at MMB — cars, trucks, plates, parts, rentals, and services on Google Play.",
-    "description": "CarSpot is a mobile automotive marketplace on Google Play for buying/selling cars and trucks, premium numbers, license plates, spare parts, rentals, and car services. I contributed backend APIs for marketplace flows while at MMB Technology — product and brand belong to the client; this entry reflects my role on the team.",
-    "technical": "Laravel RESTful APIs, schemas, and inventory-oriented modules powering the CarSpot mobile clients — listings, categories, and buyer/seller communication paths.",
+    "summary": "Automotive marketplace backend at MMB: cars, trucks, plates, parts, rentals and services on Google Play.",
+    "description": "CarSpot is a mobile automotive marketplace on Google Play for buying/selling cars and trucks, premium numbers, license plates, spare parts, rentals, and car services. I contributed backend APIs for marketplace flows while at MMB Technology. Product and brand belong to the client; this entry reflects my role on the team.",
+    "technical": "Laravel RESTful APIs, schemas and inventory-oriented modules powering the CarSpot mobile clients: listings, categories and buyer/seller communication paths.",
     "stack": [
       "Laravel",
       "APIs",
@@ -123,12 +123,13 @@
     "category": "Backend",
     "company": "Taj",
     "image": "/projects/biz-buradayiz-mobile.png",
-    "summary": "Roadside-assistance APIs at Taj — matching customers with towing, battery, tire, and service providers.",
-    "description": "Biz Buradayız (“We Are Here”) is a roadside-assistance marketplace on Google Play that connects customers with towing, battery, tire, and related service providers. Backend work was delivered while at Taj — product and brand belong to Biz Buradayız; this entry reflects my API contribution, not sole ownership.",
-    "technical": "Laravel APIs for service requests, provider matching, status updates, and mobile-oriented realtime/push hooks used by the customer app.",
+    "summary": "Ride-sharing and roadside-assistance APIs at Taj: ride matching and booking, and matching customers with towing, battery and tire providers.",
+    "description": "Biz Buradayız (“We Are Here”) is an app on Google Play that covers both ride-sharing and roadside assistance, connecting customers with drivers and with towing, battery, tire and related service providers. Backend work was delivered while at Taj. Product and brand belong to Biz Buradayız; this entry reflects my API contribution, not sole ownership.",
+    "technical": "Laravel APIs for ride matching, ride creation, booking, service requests, status updates, live driver tracking and push notifications for the mobile app.",
     "stack": [
       "Laravel",
-      "APIs",
+      "Ride-sharing",
+      "Roadside assistance",
       "Push",
       "Realtime",
       "Mobile"
@@ -141,14 +142,14 @@
   },
   {
     "slug": "zr3i",
-    "title": "Zr3i — GIS land analytics",
-    "year": "2023–2024",
+    "title": "Zr3i: Farming SaaS",
+    "year": "2024",
     "category": "Backend",
     "company": "Zr3i",
     "image": "/projects/zr3i.png",
-    "summary": "Multi-tenant fixes and GIS land-analytics integration for Zr3i.com.",
-    "description": "Zr3i is a land-analytics product. I contributed backend work around multi-tenant behavior and GIS-related integrations on Zr3i.com.",
-    "technical": "Supported multi-tenant fixes and GIS land-analytics integration across tenancy boundaries on a Laravel backend.",
+    "summary": "Architecture work and GIS API integration for a multi-tenant farming SaaS with land analytics.",
+    "description": "Zr3i is a farming SaaS with land analytics. Working part-time and remote, I improved the architecture of its multi-tenant backend and integrated GIS APIs.",
+    "technical": "Improved the architecture of the multi-tenant Laravel backend and integrated third-party GIS APIs for land analytics.",
     "stack": [
       "Laravel",
       "GIS",
@@ -163,17 +164,17 @@
   {
     "slug": "creative-minds",
     "title": "Golden Host",
-    "year": "2023–2024",
+    "year": "2023",
     "category": "Backend",
     "company": "Creative Minds",
     "image": "/projects/golden-host-mobile.png",
-    "summary": "Backend for Golden Host (web + mobile) while at Creative Minds — Saudi short-stay / property booking.",
-    "description": "Golden Host is a Saudi short-stay platform for apartments, chalets, villas, and more (website + Google Play app). I contributed as a backend team member at Creative Minds — product and brand belong to the company; this entry reflects my role on the team, not sole ownership.",
-    "technical": "Server-side features supporting booking / real-estate flows for web and mobile clients, plus related LMS chunked video upload work in the same engagement. Laravel APIs oriented for the product’s clients and operators.",
+    "summary": "Backend for Golden Host (web + mobile) while at Creative Minds: Saudi short-stay and property booking.",
+    "description": "Golden Host is a Saudi short-stay platform for apartments, chalets, villas, and more (website + Google Play app). I contributed as a backend team member at Creative Minds. Product and brand belong to the company; this entry reflects my role on the team, not sole ownership.",
+    "technical": "Server-side features for booking and real-estate flows, plus chunked video upload, for the web and mobile clients. Laravel APIs for the product's clients and operators.",
     "stack": [
       "Laravel",
       "APIs",
-      "LMS",
+      "Booking",
       "Chunked upload",
       "Mobile"
     ],
@@ -186,17 +187,17 @@
   {
     "slug": "cardnet",
     "title": "Cardnet",
-    "year": "2023–2024",
+    "year": "2023",
     "category": "Backend",
     "company": "7lsoft (Contract)",
     "image": "/projects/cardnet.png",
-    "summary": "E-commerce backend for Cardnet (via 7lsoft, contract) — digital cards, electronics, and e-invoicing.",
-    "description": "Cardnet is a shopping platform (web store + Google Play app) for digital cards and electronics. I worked on the backend on contract via 7lsoft, delivering multi-tenant refactoring, e-invoicing, and payment processing flows. Product and brand belong to the merchant; this entry reflects my contribution as a contractor.",
-    "technical": "Laravel multi-tenant commerce services for listings, checkout-related flows, compliant e-invoicing hooks, and mobile API contracts consumed by the Cardnet Android app.",
+    "summary": "Bug fixing and maintenance on the Cardnet e-commerce backend (via 7lsoft, contract) for digital cards and electronics.",
+    "description": "Cardnet is a shopping platform (web store and Google Play app) for digital cards and electronics. My role was bug fixing and maintenance on the existing backend, on contract via 7lsoft. Product and brand belong to the merchant; this entry reflects my contribution as a contractor.",
+    "technical": "Bug fixes and maintenance on the existing Laravel backend that serves the Cardnet web store and Android app.",
     "stack": [
       "Laravel",
       "E-commerce",
-      "E-invoicing",
+      "Maintenance",
       "APIs",
       "Mobile"
     ],
@@ -208,18 +209,17 @@
   },
   {
     "slug": "efatorh",
-    "title": "eFatorh — POS & E-Invoicing",
-    "year": "2023–2024",
+    "title": "eFatorh: POS & E-Invoicing",
+    "year": "2023",
     "category": "Backend",
     "company": "7lsoft (Contract)",
     "image": "/projects/efatorh-mobile.png",
-    "summary": "ZATCA-compliant POS, accounting, and e-invoicing platform (web + Android) via 7lsoft — custom API modules and SaaS subscription integrations.",
-    "description": "eFatorh (إي فاتورة) is a point-of-sale, accounting, and ZATCA-compliant e-invoicing platform (web app + Google Play) for retail shops, supermarkets, pharmacies, and restaurants. I worked on the backend on contract via 7lsoft, building custom API modules and SaaS subscription integrations alongside POS, invoicing, and reporting flows. Product and brand belong to 7lsoft; this entry reflects my contribution as a contractor.",
-    "technical": "Built custom API modules and SaaS subscription integrations in Laravel within a multi-tenant backend powering POS checkout, product catalogs, ZATCA-compliant e-invoicing, expense and revenue tracking, tax return generation, and financial reporting APIs consumed by the web dashboard and Android app.",
+    "summary": "ZATCA-compliant POS, accounting and e-invoicing platform (web and Android). Bug fixing and maintenance via 7lsoft.",
+    "description": "eFatorh (إي فاتورة) is a point-of-sale, accounting and ZATCA-compliant e-invoicing platform (web app and Google Play) for retail shops, supermarkets, pharmacies and restaurants. My role was bug fixing and maintenance on the existing backend, on contract via 7lsoft. Product and brand belong to 7lsoft; this entry reflects my contribution as a contractor.",
+    "technical": "Bug fixes and maintenance on the existing Laravel backend. The product covers POS checkout, product catalogs, ZATCA-compliant e-invoicing, expense and revenue tracking, tax returns and financial reports for the web dashboard and Android app.",
     "stack": [
       "Laravel",
-      "APIs",
-      "SaaS",
+      "Maintenance",
       "E-invoicing",
       "ZATCA",
       "POS"
@@ -251,6 +251,98 @@
       "live": "",
       "play": "",
       "repo": ""
+    }
+  },
+  {
+    "slug": "wanas",
+    "title": "Wanas",
+    "year": "2026",
+    "category": "DevOps",
+    "company": "",
+    "image": "",
+    "summary": "Deployed the project and built its GitHub Actions CI/CD (Pint, Larastan, Pest).",
+    "description": "Deployed the project and built its GitHub Actions CI/CD (Pint, Larastan, Pest).",
+    "technical": "",
+    "stack": [
+      "GitHub Actions",
+      "CI/CD",
+      "Pint",
+      "Larastan",
+      "Pest"
+    ],
+    "external": "https://wanas.me",
+    "links": {
+      "live": "https://wanas.me",
+      "play": "",
+      "repo": ""
+    }
+  },
+  {
+    "slug": "social-app",
+    "title": "Social App",
+    "year": "2023",
+    "category": "Backend",
+    "company": "",
+    "image": "",
+    "summary": "Node.js, TypeScript and Express REST API with MongoDB and JWT auth.",
+    "description": "Node.js, TypeScript and Express REST API with MongoDB and JWT auth.",
+    "technical": "",
+    "stack": [
+      "Node.js",
+      "TypeScript",
+      "Express",
+      "MongoDB",
+      "JWT"
+    ],
+    "external": "https://github.com/Isayama3/social-app",
+    "links": {
+      "live": "",
+      "play": "",
+      "repo": "https://github.com/Isayama3/social-app"
+    }
+  },
+  {
+    "slug": "h3-hexagon-generator",
+    "title": "H3 Hexagon Generator",
+    "year": "2026",
+    "category": "Tooling",
+    "company": "",
+    "image": "",
+    "summary": "Python CLI that covers countries and cities with H3 hexagons.",
+    "description": "Python CLI that covers countries and cities with H3 hexagons.",
+    "technical": "",
+    "stack": [
+      "Python",
+      "Uber H3",
+      "CLI"
+    ],
+    "external": "https://github.com/Isayama3/h3-hexagon-generator",
+    "links": {
+      "live": "",
+      "play": "",
+      "repo": "https://github.com/Isayama3/h3-hexagon-generator"
+    }
+  },
+  {
+    "slug": "agentic-workflow",
+    "title": "Agentic Workflow",
+    "year": "2026",
+    "category": "Tooling",
+    "company": "",
+    "image": "",
+    "summary": "Rules and review agents for AI coding tools, used to build Wanas.",
+    "description": "Rules and review agents for AI coding tools, used to build Wanas.",
+    "technical": "",
+    "stack": [
+      "AI coding tools",
+      "Review agents",
+      "Rules"
+    ],
+    "external": "https://github.com/Isayama3/Agentic-Workflow",
+    "links": {
+      "live": "",
+      "play": "",
+      "repo": "https://github.com/Isayama3/Agentic-Workflow"
     }
   }
 ]

@@ -64,6 +64,17 @@ function TechIcon({ slug, name }) {
   );
 }
 
+function CardLink({ project, children }) {
+  if (project.external) {
+    return (
+      <a href={project.external} {...linkAttrs(project.external)}>
+        {children}
+      </a>
+    );
+  }
+  return <Link to={`/work/${project.slug}`}>{children}</Link>;
+}
+
 function Reveal({ children, className = "", delay = 0 }) {
   const [ref, inView] = useInView();
   return (
@@ -92,7 +103,7 @@ function Stat({ value, suffix, label, active, style }) {
 
 function TypeLine({ phrases }) {
   const list = useMemo(
-    () => (phrases?.length ? phrases : ["Software Engineer"]),
+    () => (phrases?.length ? phrases : ["Senior Backend Engineer"]),
     [phrases]
   );
   const [index, setIndex] = useState(0);
@@ -144,7 +155,7 @@ function ContactForm() {
     setBusy(true);
     try {
       await sendContact({ name, email, message });
-      setStatus({ ok: true, text: "Message sent — thanks." });
+      setStatus({ ok: true, text: "Message sent. Thanks." });
       setName("");
       setEmail("");
       setMessage("");
@@ -475,7 +486,7 @@ export default function Home({ profile }) {
         <div className="project-grid">
           {projects.map((project, i) => (
             <Reveal key={project.slug} delay={i * 40} className="project-card">
-              <Link to={`/work/${project.slug}`}>
+              <CardLink project={project}>
                 <div className="project-thumb">
                   {project.image ? (
                     <img src={project.image} alt="" loading="lazy" />
@@ -492,7 +503,7 @@ export default function Home({ profile }) {
                     </span>
                   ))}
                 </div>
-              </Link>
+              </CardLink>
             </Reveal>
           ))}
         </div>
@@ -547,7 +558,7 @@ export default function Home({ profile }) {
             Let&apos;s Build Something <span className="accent-text">Amazing</span>
           </h2>
           <p className="hero-lead center-lead">
-            Available for software engineering roles with a backend focus, and contract work. If you need solid APIs and server-side systems — or just want to say hi — inbox is open.
+            Available for senior backend roles and contract work. If you need solid APIs and server-side systems, or just want to say hi, my inbox is open.
           </p>
         </Reveal>
         <div className="contact-grid">

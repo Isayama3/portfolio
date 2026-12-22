@@ -2,37 +2,49 @@
   "name": "Ahmed Ismail",
   "fullName": "Ahmed Ismail Ahmed",
   "brand": "Ahmed Ismail",
-  "role": "Software Engineer",
+  "role": "Senior Backend Engineer",
   "typedRoles": [
-    "Software Engineer",
-    "Backend-Focused Engineer",
-    "API & Systems Engineer",
-    "Platform Engineer"
+    "Senior Backend Engineer",
+    "Laravel & Node.js",
+    "APIs & Integrations"
   ],
-  "tagline": "Software engineer with a backend focus — scalable APIs, queues, and systems built for real traffic.",
+  "tagline": "Senior backend engineer building scalable APIs, queues and systems for real traffic.",
   "location": "Dokki, Giza, Egypt",
   "availability": "Available for Projects",
   "cv": "/cv.pdf",
   "photo": "/images/profile.jpg",
   "phone": "+20 10 6643 6323",
-  "intro": "Software engineer with a backend focus — APIs, data pipelines, integrations, and the infrastructure that keeps products fast and reliable.",
+  "intro": "Senior backend engineer building APIs, data pipelines, integrations and the infrastructure that keeps products fast and reliable.",
   "aiNote": "I use AI tools day-to-day to enhance delivery speed and code quality.",
-  "about": "Software Engineer with 5+ years and a strong backend focus — architecture, APIs, and product delivery. I design and ship server-side systems for travel, SaaS, marketplace, and mobile products — from APIs through production.",
+  "about": "Senior backend engineer with 5 years of experience in Laravel, Node.js and PostgreSQL, across hotel booking, ride-sharing, e-commerce and multi-tenant SaaS.",
   "aboutPillars": [
     {
       "title": "The Vision",
-      "body": "I don't just write endpoints — I build backend systems that stay up under traffic. Clear domains, pragmatic designs, and APIs clients can trust.",
-      "tags": ["Problem Solver", "Reliable", "Detail Oriented"]
+      "body": "I don't just write endpoints. I build backend systems that stay up under traffic. Clear domains, pragmatic designs, and APIs clients can trust.",
+      "tags": [
+        "Problem Solver",
+        "Reliable",
+        "Detail Oriented"
+      ]
     },
     {
       "title": "API Craft",
       "body": "REST APIs for web and mobile clients, OpenAPI docs, modular integrations, and multi-tenant product backends.",
-      "tags": ["REST", "OpenAPI", "Multi-tenancy"]
+      "tags": [
+        "REST",
+        "OpenAPI",
+        "Multi-tenancy"
+      ]
     },
     {
       "title": "Backend Architecture",
-      "body": "Queues, WebSockets, Redis caching, streaming pipelines, Docker, and CI/CD — the layer that makes high-traffic products feel instant.",
-      "tags": ["Laravel", "Redis", "PostgreSQL", "WebSockets"]
+      "body": "Queues, WebSockets, Redis caching, streaming pipelines, Docker and CI/CD: the layer that makes high-traffic products feel instant.",
+      "tags": [
+        "Laravel",
+        "Redis",
+        "PostgreSQL",
+        "WebSockets"
+      ]
     }
   ],
   "links": {
@@ -43,83 +55,301 @@
     "website": ""
   },
   "stats": [
-    { "value": 5, "suffix": "+", "label": "Experience" },
-    { "value": 12, "suffix": "+", "label": "Projects" },
-    { "value": 6, "suffix": "+", "label": "Integrations" }
+    {
+      "value": 5,
+      "suffix": "",
+      "label": "Experience"
+    },
+    {
+      "value": 15,
+      "suffix": "",
+      "label": "Projects"
+    },
+    {
+      "value": 10,
+      "suffix": "",
+      "label": "Integrations"
+    }
   ],
   "techStack": [
-    { "name": "PHP", "icon": "php" },
-    { "name": "Laravel", "icon": "laravel" },
-    { "name": "Node.js", "icon": "nodedotjs" },
-    { "name": "Express", "icon": "express" },
-    { "name": "PostgreSQL", "icon": "postgresql" },
-    { "name": "Redis", "icon": "redis" },
-    { "name": "MySQL", "icon": "mysql" },
-    { "name": "MongoDB", "icon": "mongodb" },
-    { "name": "Meilisearch", "icon": "meilisearch" },
-    { "name": "Elasticsearch", "icon": "elasticsearch" },
-    { "name": "WebSockets", "icon": "" },
-    { "name": "Docker", "icon": "docker" },
-    { "name": "Git", "icon": "git" },
-    { "name": "TypeScript", "icon": "typescript" }
+    {
+      "name": "PHP",
+      "icon": "php"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "Go",
+      "icon": "go"
+    },
+    {
+      "name": "C#",
+      "icon": ""
+    },
+    {
+      "name": "SQL",
+      "icon": ""
+    },
+    {
+      "name": "Bash",
+      "icon": "gnubash"
+    },
+    {
+      "name": "Laravel",
+      "icon": "laravel"
+    },
+    {
+      "name": "Laravel Octane",
+      "icon": "laravel"
+    },
+    {
+      "name": "Laravel Scout",
+      "icon": "laravel"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Express",
+      "icon": "express"
+    },
+    {
+      "name": "Strapi",
+      "icon": "strapi"
+    },
+    {
+      "name": "Filament",
+      "icon": ""
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "MySQL",
+      "icon": "mysql"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "mongodb"
+    },
+    {
+      "name": "Redis",
+      "icon": "redis"
+    },
+    {
+      "name": "Meilisearch",
+      "icon": "meilisearch"
+    },
+    {
+      "name": "Elasticsearch",
+      "icon": "elasticsearch"
+    },
+    {
+      "name": "RabbitMQ",
+      "icon": "rabbitmq"
+    },
+    {
+      "name": "Laravel Horizon",
+      "icon": "laravel"
+    },
+    {
+      "name": "Redis Pub/Sub",
+      "icon": "redis"
+    },
+    {
+      "name": "WebSockets",
+      "icon": ""
+    },
+    {
+      "name": "Laravel Reverb",
+      "icon": "laravel"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "Kubernetes",
+      "icon": "kubernetes"
+    },
+    {
+      "name": "Helm",
+      "icon": "helm"
+    },
+    {
+      "name": "GitHub Actions",
+      "icon": "githubactions"
+    },
+    {
+      "name": "GitLab CI",
+      "icon": "gitlab"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "GCP",
+      "icon": "googlecloud"
+    },
+    {
+      "name": "Grafana",
+      "icon": "grafana"
+    },
+    {
+      "name": "Pest",
+      "icon": ""
+    },
+    {
+      "name": "PHPUnit",
+      "icon": ""
+    },
+    {
+      "name": "Postman",
+      "icon": "postman"
+    },
+    {
+      "name": "Stress testing",
+      "icon": ""
+    },
+    {
+      "name": "Stripe",
+      "icon": "stripe"
+    },
+    {
+      "name": "PayTabs",
+      "icon": ""
+    },
+    {
+      "name": "PayFort",
+      "icon": ""
+    },
+    {
+      "name": "Paymob",
+      "icon": ""
+    },
+    {
+      "name": "Tabby",
+      "icon": ""
+    },
+    {
+      "name": "Tamara",
+      "icon": ""
+    },
+    {
+      "name": "Zoho Books",
+      "icon": "zoho"
+    },
+    {
+      "name": "Hotel APIs",
+      "icon": ""
+    },
+    {
+      "name": "Uber H3",
+      "icon": "uber"
+    },
+    {
+      "name": "GIS APIs",
+      "icon": ""
+    }
   ],
   "services": [
     {
       "title": "Backend & API",
       "body": "Robust server-side logic, database design, and secure API integration for web and mobile products.",
-      "points": ["RESTful APIs", "Database modeling", "Auth & security", "Cloud-ready Docker deploys"]
+      "points": [
+        "RESTful APIs",
+        "Database modeling",
+        "Auth & security",
+        "Cloud-ready Docker deploys"
+      ]
     },
     {
       "title": "Queues & Realtime",
       "body": "Job workers, WebSockets, and data pipelines for products that update live.",
-      "points": ["Horizon / queues", "Live pricing & presence", "Streaming ingest", "Scheduled supplier sync"]
+      "points": [
+        "Horizon / queues",
+        "Live pricing & presence",
+        "Streaming ingest",
+        "Scheduled supplier sync"
+      ]
     },
     {
       "title": "Product backends",
       "body": "Multi-tenant SaaS and commerce backends from architecture to production.",
-      "points": ["Multi-tenancy", "Order workflows", "Admin (Filament)", "Marketplace flows"]
+      "points": [
+        "Multi-tenancy",
+        "Order workflows",
+        "Admin (Filament)",
+        "Marketplace flows"
+      ]
     },
     {
       "title": "Integrations",
-      "body": "Payment gateways and travel-supplier APIs — checkout, hotel mapping, search, rates, and booking flows.",
+      "body": "Payment gateways, accounting and hotel APIs for checkout, hotel mapping, search, rates and booking flows.",
       "points": [
-        "Payments: Stripe, PayTabs, PayFort, Paymob",
-        "Travel: third-party hotel rates and content providers"
+        "Payments: Stripe, PayTabs, PayFort, Paymob, Tabby, Tamara",
+        "Accounting: Zoho Books",
+        "Travel: third-party hotel rates and content"
       ]
     }
   ],
   "experience": [
     {
-      "org": "Hojuzat — OTA Travel Platform",
-      "meta": "Full-time / Hybrid · Dokki, Egypt · Hojuzat.com",
-      "title": "Software Engineer",
-      "years": "Dec 2024 – Present",
-      "note": "OTA travel platform — search, rates, content, booking flows, and third-party hotel integrations.",
+      "org": "Hojuzat",
+      "meta": "Hotel booking platform · Full-time / Hybrid · Dokki, Egypt · Hojuzat.com",
+      "title": "Senior Backend Engineer",
+      "years": "Dec 2024 – Dec 2026",
+      "note": "Hotel booking platform: search, import, rates, content and third-party hotel APIs.",
       "bullets": [
-        "Designed the core application database schema and participated in designing the backend system architecture — SOLID and clean architecture.",
-        "Built the global hotel-fetching service to ingest and sync hotel inventory from providers all over the world.",
-        "Cut hotel list and rate-fetch load time from ~2 minutes to ~10 seconds via caching, query, and API payload work.",
-        "Sped up multi-supplier ingest, room mapping, and Meilisearch indexing from hours to seconds with async workers and streaming generators.",
-        "Built a Strategy/Factory + DI integration layer for third-party hotel rates and content without rewriting core search/booking.",
-        "Shipped API V1 → V2 with parallel services and OpenAPI; tuned Horizon/Docker for lower peak CPU/memory and faster deploys.",
-        "Participated in designing the application schema and system architecture.",
-        "Built the service that fetches hotels from all over the world."
+        "Cut hotel search time by over 90% with HTTP pooling, caching, SQL tuning and lower memory use, sending results live in chunks with Redis Pub/Sub and WebSockets (Laravel Reverb).",
+        "Built a 3-layer import (fetch, transform, store) for any country, city or hotel, cutting runs from hours to minutes with RabbitMQ, HTTP pooling, chunking, CSV COPY and profiling.",
+        "Stress tested the main API with QA and DevOps to set the right resources for each pod.",
+        "Rotating Scrum Master; led the backend team and deployments for 2 sprints.",
+        "Used Meilisearch for fuzzy text search, relevance ranking and hotel list filters (facets).",
+        "Integrated third-party hotel APIs that provide live rates and hotel content.",
+        "Built the supplier layer with Strategy and Factory patterns to simplify adding suppliers.",
+        "Built city and country polygons with Python and Uber H3 to fetch hotels by area.",
+        "Released REST API V2 alongside V1 with OpenAPI docs, so existing clients kept working."
       ],
-      "tags": ["Laravel", "Horizon", "Redis", "Meilisearch", "Docker", "Hotel APIs"],
+      "tags": [
+        "Laravel",
+        "PostgreSQL",
+        "Redis",
+        "RabbitMQ",
+        "Meilisearch",
+        "Reverb",
+        "Hotel APIs"
+      ],
       "kind": "work"
     },
     {
       "org": "Neotrick",
-      "meta": "Team delivery · Client products",
+      "meta": "Part-time",
       "title": "Backend Software Engineer",
-      "years": "Jan 2024 – Apr 2026",
-      "note": "Part of the Neotrick backend team on EOT (group game) and King Khalid Foundation careers.",
+      "years": "Jan 2026 – Apr 2026",
+      "note": "Backend team work on EOT (group game) and King Khalid Foundation Careers.",
       "bullets": [
-        "EOT (eot.com.sa): backend APIs for game sessions, teams, categories, history, and session credits for iOS/Android clients.",
-        "King Khalid Foundation Careers (careers.kkf.org.sa): backend support for careers/job flows and foundation web services.",
-        "Delivered as part of the Neotrick team — product ownership remained with the clients."
+        "Built APIs with the team for EOT (group game) and King Khalid Foundation Careers."
       ],
-      "tags": ["Laravel", "APIs", "EOT", "KKF", "Mobile"],
+      "tags": [
+        "Laravel",
+        "APIs",
+        "EOT",
+        "KKF"
+      ],
       "kind": "work"
     },
     {
@@ -127,27 +357,35 @@
       "meta": "Full-time / On-site · Dokki, Egypt",
       "title": "Backend Software Engineer",
       "years": "Apr 2024 – Dec 2024",
-      "note": "Biz Buradayız & Taj ride-sharing — matching, booking, and realtime location.",
+      "note": "Taj and Biz Buradayız: ride-sharing and roadside assistance.",
       "bullets": [
-        "Biz Buradayız (Google Play) & Taj Ride-Sharing: ride-sharing backend workflows for dynamic user matching and real-time location communication.",
-        "Core Ride-Sharing Engine: RESTful APIs for real-time driver tracking, ride creation, booking workflows, and shared-ride approval.",
-        "Real-Time Communications: location streaming and push notification pipelines for booking status and ride approvals."
+        "Built ride-matching APIs for Taj and Biz Buradayız (also roadside assistance).",
+        "Wrote the REST APIs for ride creation, booking and approving users for shared rides.",
+        "Added live driver tracking and push notifications for booking status and ride approvals."
       ],
-      "tags": ["Laravel", "APIs", "Realtime", "Push", "Biz Buradayız"],
+      "tags": [
+        "Laravel",
+        "APIs",
+        "Realtime",
+        "Push",
+        "Biz Buradayız"
+      ],
       "kind": "work"
     },
     {
-      "org": "ZR3i.COM",
-      "meta": "Part-time / Remote · Egypt",
+      "org": "ZR3i",
+      "meta": "Part-time / Remote",
       "title": "Backend Software Engineer",
       "years": "Mar 2024 – Jun 2024",
-      "note": "AgTech and precision agriculture SaaS — land analytics via satellite and GIS.",
+      "note": "Multi-tenant farming SaaS with land analytics.",
       "bullets": [
-        "AgTech and precision agriculture SaaS platform delivering land analytics via satellite and GIS integrations.",
-        "Multi-Tenant Architecture: resolved critical architectural and database issues in the multi-tenant core for web and mobile clients.",
-        "GIS Integration: third-party GIS APIs for automated land analysis and precision agricultural data."
+        "Improved the architecture of a multi-tenant farming SaaS and integrated GIS APIs."
       ],
-      "tags": ["Laravel", "Multi-tenancy", "GIS"],
+      "tags": [
+        "Laravel",
+        "Multi-tenancy",
+        "GIS"
+      ],
       "kind": "work"
     },
     {
@@ -155,41 +393,55 @@
       "meta": "Full-time / On-site · Maadi, Egypt",
       "title": "Backend Software Engineer",
       "years": "Oct 2023 – Apr 2024",
-      "note": "Automotive marketplace platform — digital car sales and auto-market apps.",
+      "note": "CarSpot automotive marketplace.",
       "bullets": [
-        "Automotive marketplace platform specializing in digital car sales and auto-market applications.",
-        "CarSpot Automotive App (Google Play): backend RESTful services, database schemas, car search filters, and vehicle listing modules."
+        "Built the CarSpot marketplace backend: REST APIs, database schema and search filters."
       ],
-      "tags": ["Laravel", "APIs", "Marketplace", "CarSpot"],
+      "tags": [
+        "Laravel",
+        "APIs",
+        "Marketplace",
+        "CarSpot"
+      ],
       "kind": "work"
     },
     {
-      "org": "Contract Projects",
-      "meta": "Contract · Jun 2023 – Oct 2023",
+      "org": "Contract projects (Creative Minds and 7lsoft)",
+      "meta": "Contract",
       "title": "Backend Software Engineer",
       "years": "Jun 2023 – Oct 2023",
-      "note": "Cardnet (7lsoft), Golden Host (Creative Minds), e-Fatorah & iPluto.",
+      "note": "Golden Host and iPluto (Creative Minds), Cardnet and eFatorh (7lsoft).",
       "bullets": [
-        "Cardnet (Google Play, via 7lsoft): multi-tenant backend refactor and compliant e-invoicing / payment processing.",
-        "Golden Host (Google Play, via Creative Minds): backend booking for real-estate hosting and chunked video upload for low-bandwidth.",
-        "e-Fatorah & iPluto: custom API modules, SaaS subscription integrations, and multi-tenant fixes across travel and LMS platforms."
+        "Creative Minds: Golden Host (booking, chunked video upload) and iPluto (e-learning APIs).",
+        "7lsoft: Cardnet and eFatorh (bug fixing and maintenance)."
       ],
-      "tags": ["Laravel", "Cardnet", "Golden Host", "E-invoicing", "LMS"],
+      "tags": [
+        "Laravel",
+        "Golden Host",
+        "iPluto",
+        "Cardnet",
+        "eFatorh"
+      ],
       "kind": "work"
     },
     {
-      "org": "Nullisues International — Software House",
+      "org": "Nullisues International, software house",
       "meta": "Hybrid",
       "title": "Backend Software Engineer",
       "years": "Oct 2021 – Jun 2023",
-      "note": "Led backend for Jiovaniaff SaaS v2 and e-commerce apps.",
+      "note": "Led the backend for Jiovaniaff v1 and v2, Kayan and Egygomla.",
       "bullets": [
-        "Led backend for Jiovaniaff SaaS v2 (affiliate) and e-commerce apps (Kayan, Jiovaniaff v1, Egygomla).",
-        "Built multi-tenant Laravel apps (custom HMVC) with Redis caching/queues, Docker, and Laravel Octane.",
-        "Optimized APIs for React/Flutter with raw SQL over Eloquent; State pattern for order workflows.",
-        "Added real-time features with Ratchet WebSockets on PostgreSQL."
+        "Led the backend for Jiovaniaff v1, Jiovaniaff v2 (affiliate SaaS), Kayan and Egygomla.",
+        "Built multi-tenant Laravel apps on custom HMVC with Redis, Docker and Octane.",
+        "Used raw SQL to speed up APIs and added real-time features with WebSockets."
       ],
-      "tags": ["Laravel", "Octane", "Redis", "Multi-tenant", "WebSockets"],
+      "tags": [
+        "Laravel",
+        "Octane",
+        "Redis",
+        "Multi-tenant",
+        "WebSockets"
+      ],
       "kind": "work"
     },
     {
@@ -197,8 +449,11 @@
       "meta": "Education",
       "title": "B.S. in CS & IT",
       "years": "2017 – 2021",
-      "note": "Computer science foundation — later focused into backend software engineering, systems, and APIs.",
-      "tags": ["Problem Solving", "CS Fundamentals"],
+      "note": "Computer science foundation, later focused on backend engineering, systems and APIs.",
+      "tags": [
+        "Problem Solving",
+        "CS Fundamentals"
+      ],
       "kind": "education"
     }
   ],
@@ -208,22 +463,36 @@
       "org": "ITI",
       "years": "",
       "body": "Backend-focused training covering server-side architecture and delivery practices.",
-      "tags": ["Backend", "APIs", "PHP"]
+      "tags": [
+        "Backend",
+        "APIs",
+        "PHP"
+      ]
     },
     {
       "title": "Backend Internship",
       "org": "Ibda3.tech",
       "years": "",
       "body": "Hands-on backend internship building real features in a product team environment.",
-      "tags": ["Laravel", "Team Delivery"]
+      "tags": [
+        "Laravel",
+        "Team Delivery"
+      ]
     },
     {
       "title": "B.S. in CS & IT",
       "org": "Mansoura University",
       "years": "2017 – 2021",
       "body": "Degree in Computer Science & Information Technology.",
-      "tags": ["Algorithms", "Databases", "Software"]
+      "tags": [
+        "Algorithms",
+        "Databases",
+        "Software"
+      ]
     }
   ],
-  "languages": ["Arabic", "English — B2"]
+  "languages": [
+    "Arabic",
+    "English (B2)"
+  ]
 }
