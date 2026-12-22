@@ -1,15 +1,2 @@
-# Link-preview bots only: lets them read Open Graph tags and og-image.png.
-# Search engines stay blocked; pages also send noindex.
-User-agent: Twitterbot
-User-agent: LinkedInBot
-User-agent: facebookexternalhit
-User-agent: Facebot
-User-agent: WhatsApp
-User-agent: TelegramBot
-User-agent: Slackbot
-User-agent: Slackbot-LinkExpanding
-User-agent: Discordbot
-Allow: /
-
 User-agent: *
-Disallow: /
+Allow: /
