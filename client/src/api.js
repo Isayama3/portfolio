@@ -1,25 +1,11 @@
 import profile from "./data/profile.json";
 import projects from "./data/projects.json";
 
-export async function getProfile() {
-  return profile;
-}
-
-export async function getProjects() {
-  return projects;
-}
-
-export async function getProject(slug) {
-  return projects.find((p) => p.slug === slug) || null;
-}
+export { profile, projects };
 
 export async function sendContact({ name, email, message }) {
   const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY;
-  if (!accessKey) {
-    throw new Error(
-      "Contact form is not configured. Add VITE_WEB3FORMS_ACCESS_KEY (free at web3forms.com)."
-    );
-  }
+  if (!accessKey) throw new Error("Contact form is not configured: set VITE_WEB3FORMS_ACCESS_KEY.");
 
   const res = await fetch("https://api.web3forms.com/submit", {
     method: "POST",
@@ -35,9 +21,7 @@ export async function sendContact({ name, email, message }) {
     }),
   });
   const data = await res.json().catch(() => ({}));
-  if (!res.ok || data.success === false) {
-    throw new Error(data.message || "Failed to send message");
-  }
+  if (!res.ok || data.success === false) throw new Error(data.message || "Failed to send message");
   return data;
 }
 
@@ -51,8 +35,6 @@ export function realLink(value) {
 /** Open http(s) links in a new tab; leave mailto/tel/relative alone. */
 export function linkAttrs(href) {
   if (!href || typeof href !== "string") return {};
-  if (/^https?:\/\//i.test(href)) {
-    return { target: "_blank", rel: "noopener noreferrer" };
-  }
+  if (/^https?:\/\//i.test(href)) return { target: "_blank", rel: "noopener noreferrer" };
   return {};
 }

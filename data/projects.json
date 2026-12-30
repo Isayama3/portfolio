@@ -24,7 +24,23 @@
       "live": "https://wanas.me",
       "play": "",
       "repo": ""
-    }
+    },
+    "what": "Arabic women's health platform: an app for mothers, an app for doctors and a clinic dashboard.",
+    "role": "I planned, designed and built all of it on my own, with help from AI coding tools.",
+    "ar": {
+      "title": "Wanas: منصة لصحة المرأة",
+      "year": "أغسطس 2026 – الآن",
+      "category": "مشروع فردي",
+      "badge": "مشروع فردي",
+      "what": "منصة عربية لصحة المرأة: تطبيق للأمهات، وتطبيق للأطباء، ولوحة تحكم للعيادات.",
+      "role": "خططت لها وصممتها وبنيتها كلها وحدي، بمساعدة أدوات برمجة بالذكاء الاصطناعي.",
+      "summary": "منصة عربية لصحة المرأة خططت لها وصممتها وبنيتها وحدي بمساعدة أدوات برمجة بالذكاء الاصطناعي: تطبيق للأمهات، وتطبيق للأطباء، ولوحة تحكم للعيادات، ولوحة إدارة، والـ API، والنشر الآلي (CI/CD).",
+      "description": "ونس (Wanas) منصة لصحة المرأة والأمومة، العربية فيها هي الأساس ومكتوبة بالعامية المصرية. يشمل تطبيق الأمهات متابعة الدورة الشهرية والحمل ومجتمعًا ومقالات صحية. وللأطباء والعيادات تطبيق خاص ولوحة تحكم للروشتات والسجلات الطبية وكروت المتابعة والاستشارات.\n\nأنا الشخص الوحيد الذي يعمل عليها وأتولى دور مهندس المنتج: حددت نطاق الإصدار الأول (متابعة الدورة والمجتمع والمقالات) وأجلت الباقي لمراحل لاحقة. أبنيها بوكلاء برمجة بالذكاء الاصطناعي من خلال طريقة عمل صممتها، وأراجع الكود وأختبر كل ميزة بنفسي.",
+      "technical": "Laravel API مع طوابير المهام والجدولة والبريد. يستطيع الطبيب إملاء الروشتة بصوته، ويحوّلها Gemini إلى مسودة منظمة يراجعها الطبيب. تطبيقان بـ Flutter بالعربية (من اليمين لليسار)، واحد للأمهات وواحد للأطباء، بنظام تصميم واحد. لوحتان بـ Filament: لوحة إدارة للمحتوى والإشراف، وبوابة للعيادات. خط GitHub Actions يشغّل Pint وLarastan (مستوى 8) وPest على PHP 8.4 و8.5، وينشر الـ backend.",
+      "result": "منتج كامل بيد شخص واحد: تطبيقان للهاتف، ولوحة للعيادات، ولوحة إدارة، والـ API."
+    },
+    "result": "A complete product by one person: two mobile apps, a clinic dashboard, an admin panel and the API.",
+    "cover": "/projects/covers/wanas.webp"
   },
   {
     "slug": "hojuzat",
@@ -50,31 +66,61 @@
       "live": "https://hojuzat.com",
       "play": "https://play.google.com/store/apps/details?id=com.hojuzat.offers&hl=en",
       "repo": ""
-    }
+    },
+    "what": "Hotel booking platform: a website and an Android app.",
+    "role": "On the team, I built the hotel import and the search, and connected third-party hotel APIs.",
+    "ar": {
+      "title": "Hojuzat: موقع وتطبيق",
+      "year": "ديسمبر 2024 – ديسمبر 2026",
+      "category": "برمجة الخادم (Backend)",
+      "what": "منصة لحجز الفنادق: موقع إلكتروني وتطبيق أندرويد.",
+      "role": "ضمن الفريق، بنيت استيراد بيانات الفنادق والبحث، وربطت واجهات (APIs) فنادق من جهات خارجية.",
+      "summary": "منصة لحجز الفنادق (موقع وتطبيق أندرويد). بنيت استيراد الفنادق والبحث، وربطت واجهات فنادق من جهات خارجية.",
+      "description": "Hojuzat منصة لحجز الفنادق لها موقع إلكتروني وتطبيق أندرويد على Google Play. بصفتي مهندس backend في الفريق، بنيت استيراد بيانات الفنادق والبحث، وربطت واجهات فنادق من جهات خارجية توفر الأسعار المباشرة ومحتوى الفنادق للموقع والتطبيق.",
+      "technical": "يستخدم البحث HTTP pooling والتخزين المؤقت (caching) وتحسين استعلامات SQL، ويرسل النتائج على دفعات بشكل مباشر عبر Redis Pub/Sub وWebSockets (Laravel Reverb). ويتولى Meilisearch البحث النصي المرن وترتيب النتائج حسب الصلة وفلاتر قوائم الفنادق.\n\nاستيراد الفنادق من ثلاث طبقات (جلب وتحويل وتخزين) ويعمل على RabbitMQ مع HTTP pooling والتقسيم إلى دفعات وCSV COPY. تتصل واجهات الفنادق من خلال طبقة مورّدين مبنية بنمطي Strategy وFactory. وتسمح حدود المدن والدول المبنية بـ Python وUber H3 بجلب الفنادق حسب المنطقة. ويعمل REST API V2 بجانب V1 مع توثيق OpenAPI.",
+      "result": "قللت وقت البحث عن الفنادق بأكثر من 90%."
+    },
+    "featured": true,
+    "result": "I cut hotel search time by over 90%.",
+    "cover": "/projects/covers/hojuzat.webp"
   },
   {
-    "slug": "agentic-workflow",
-    "title": "Agentic Workflow",
-    "year": "2026",
-    "category": "Tooling",
-    "company": "",
-    "image": "/projects/agentic-workflow.png",
-    "pageImage": "/projects/agentic-workflow-diagram.jpg",
-    "summary": "Rules, subagents, skills and safety hooks that let AI coding tools build each feature through one planned and reviewed workflow. I used it to build Wanas.",
-    "description": "Agentic Workflow is a starter workspace for building software with AI coding tools from one source of truth: the same rules file is shared by Claude Code, Codex, Cursor and Antigravity. I designed the workflow and its steps. The skill files were written with AI help and reviewed by me.",
-    "technical": "Every feature goes through five phases. A read-only planner writes a plan and waits for approval. The build stays inside the approved scope on a feature branch. Targeted tests and independent code and UI reviewer subagents check the work. A docs checker keeps the project map up to date, and lessons from each feature feed the next plan.\n\nPreToolUse hooks in safety-guard.py block destructive database commands, risky git commands, reading .env files and unscoped full test suites, and ask before commits and pushes. The repo bundles 17 skills for planning, Laravel, React, mobile UI and testing. 15 of them come from open-source projects and are credited with their licenses.",
+    "slug": "creative-minds",
+    "title": "Golden Host",
+    "year": "2023",
+    "category": "Backend",
+    "company": "Creative Minds",
+    "image": "/projects/golden-host-mobile.png",
+    "summary": "Backend for Golden Host (web + mobile) while at Creative Minds: Saudi short-stay and property booking.",
+    "description": "Golden Host is a Saudi short-stay platform for apartments, chalets, villas, and more (website + Google Play app). I contributed as a backend team member at Creative Minds. Product and brand belong to the company; this entry reflects my role on the team, not sole ownership.",
+    "technical": "Server-side features for booking and real-estate flows, plus chunked video upload, for the web and mobile clients. Laravel APIs for the product's clients and operators.",
     "stack": [
-      "Claude Code",
-      "Codex",
-      "Cursor",
-      "Subagents",
-      "Python"
+      "Laravel",
+      "APIs",
+      "Booking",
+      "Chunked upload",
+      "Mobile"
     ],
     "links": {
-      "live": "",
-      "play": "",
-      "repo": "https://github.com/Isayama3/Agentic-Workflow"
-    }
+      "live": "https://goldenhost.co/",
+      "play": "https://play.google.com/store/apps/details?id=com.cemsit.golden_host&hl=en",
+      "repo": ""
+    },
+    "what": "Saudi short-stay booking for apartments, chalets and villas: a website and an Android app.",
+    "role": "As part of the Creative Minds backend team, I worked on booking and property features and video upload.",
+    "ar": {
+      "title": "Golden Host",
+      "category": "برمجة الخادم (Backend)",
+      "what": "منصة سعودية لحجز الإقامة القصيرة في الشقق والشاليهات والفلل: موقع وتطبيق أندرويد.",
+      "role": "ضمن فريق الـ backend في Creative Minds، عملت على ميزات الحجز والعقارات ورفع الفيديو.",
+      "summary": "الـ backend الخاص بـ Golden Host (موقع وتطبيق) أثناء عملي في Creative Minds: حجز الإقامة القصيرة والعقارات في السعودية.",
+      "description": "Golden Host منصة سعودية للإقامة القصيرة في الشقق والشاليهات والفلل وغيرها (موقع وتطبيق على Google Play). شاركت كعضو في فريق الـ backend في Creative Minds. المنتج والعلامة التجارية ملك الشركة، وهذا العرض يوضح دوري ضمن الفريق وليس ملكية منفردة.",
+      "technical": "ميزات من جهة الخادم لعمليات الحجز والعقارات، مع رفع الفيديو على أجزاء، للموقع والتطبيق. واجهات Laravel API لتطبيقات المنتج ومشغّليه.",
+      "result": "حجز إقامة قصيرة على الويب وأندرويد، مع رفع الفيديو على أجزاء."
+    },
+    "featured": true,
+    "result": "Short-stay booking on the web and Android, including video uploads sent in parts.",
+    "cover": "/projects/covers/creative-minds.webp"
   },
   {
     "slug": "fwazir",
@@ -97,75 +143,20 @@
       "live": "",
       "play": "https://play.google.com/store/apps/details?id=com.mubdaa.fwazir&hl=en",
       "repo": ""
-    }
-  },
-  {
-    "slug": "eot",
-    "title": "EOT: Group Game Platform",
-    "year": "Jan 2026 – Apr 2026",
-    "category": "Backend",
-    "company": "Neotrick",
-    "image": "/projects/eot.png",
-    "summary": "Backend team work at Neotrick for EOT: Arabic group/party game sessions, teams, categories and credits (iOS & Android).",
-    "description": "EOT (eot.com.sa) is a Saudi Arabic social/group game product (marketing site + App Store & Google Play). While at Neotrick I was part of the backend team building APIs for session lifecycle, teams, category packs, history, and session credits. Product and brand belong to EOT; this entry reflects my contribution on the Neotrick delivery team.",
-    "technical": "Contributed RESTful APIs for session creation/settings, team membership, game category catalogs, session history, and credit/balance flows for mobile clients. Auth, validation, and data models keep multi-player session state consistent across devices.",
-    "stack": [
-      "Laravel",
-      "APIs",
-      "Mobile",
-      "Sessions",
-      "PostgreSQL"
-    ],
-    "links": {
-      "live": "https://eot.com.sa/",
-      "play": "",
-      "repo": ""
-    }
-  },
-  {
-    "slug": "kkf-careers",
-    "title": "King Khalid Foundation: Careers",
-    "year": "Jan 2026 – Apr 2026",
-    "category": "Backend",
-    "company": "Neotrick",
-    "image": "/projects/kkf-careers.png",
-    "summary": "Backend team work at Neotrick for the King Khalid Foundation careers portal: jobs, applications and foundation web services.",
-    "description": "King Khalid Foundation careers (careers.kkf.org.sa) is the foundation’s hiring and careers surface within the broader KKF digital presence. At Neotrick I was part of the backend team supporting careers/job flows and related APIs for the foundation’s web products. Product and brand belong to King Khalid Foundation; this entry reflects my role on the Neotrick team.",
-    "technical": "Contributed server-side APIs and integrations for careers listings, applicant flows, and content-backed foundation pages consumed by the Arabic/English web clients. Focused on reliable CRUD, validation, and admin-facing data for hiring content.",
-    "stack": [
-      "Laravel",
-      "APIs",
-      "CMS",
-      "Careers",
-      "PostgreSQL"
-    ],
-    "links": {
-      "live": "https://careers.kkf.org.sa/",
-      "play": "",
-      "repo": ""
-    }
-  },
-  {
-    "slug": "carspot",
-    "title": "CarSpot",
-    "year": "2023–2024",
-    "category": "Backend",
-    "company": "MMB Technology",
-    "image": "/projects/car-spot-mobile.png",
-    "summary": "Automotive marketplace backend at MMB: cars, trucks, plates, parts, rentals and services on Google Play.",
-    "description": "CarSpot is a mobile automotive marketplace on Google Play for buying/selling cars and trucks, premium numbers, license plates, spare parts, rentals, and car services. I contributed backend APIs for marketplace flows while at MMB Technology. Product and brand belong to the client; this entry reflects my role on the team.",
-    "technical": "Laravel RESTful APIs, schemas and inventory-oriented modules powering the CarSpot mobile clients: listings, categories and buyer/seller communication paths.",
-    "stack": [
-      "Laravel",
-      "APIs",
-      "Marketplace",
-      "Mobile"
-    ],
-    "links": {
-      "live": "",
-      "play": "https://play.google.com/store/apps/details?id=com.application.carspot&hl=en",
-      "repo": ""
-    }
+    },
+    "what": "An Arabic riddles and trivia game on Google Play that also works offline.",
+    "role": "I worked on the app.",
+    "ar": {
+      "title": "فوازير: لعبة ألغاز ومعلومات",
+      "category": "تطبيقات الهاتف",
+      "what": "لعبة عربية للفوازير والمعلومات على Google Play، تعمل أيضًا بدون إنترنت.",
+      "role": "عملت على التطبيق.",
+      "summary": "لعبة هاتف عربية للفوازير والمعلومات على Google Play: مستويات متدرجة وموسوعة ومهام يومية وتحديات ولعب بدون إنترنت.",
+      "description": "فوازير وحلها (Fawazir) لعبة عربية للألغاز والفوازير منشورة على Google Play من Mubdaa. عملت على التطبيق، وهو مصمم لكل الأعمار ويجمع بين رحلة مستويات منظمة، وموسوعة فوازير مقسمة، ومهام يومية، وتحديات بوقت، وإنجازات، ومتجر مكافآت داخل اللعبة، مع دعم كامل للعب بدون إنترنت.",
+      "technical": "خريطة مستويات متدرجة ونظام لفتح الفصول، ومكتبة مقسمة للفوازير والمعلومات، ومتابعة المهام اليومية، وإنجازات، وعملة ومتجر داخل اللعبة، وحفظ محلي للعب بسلاسة بدون إنترنت على أندرويد."
+    },
+    "featured": false,
+    "cover": "/projects/covers/fwazir.webp"
   },
   {
     "slug": "biz-buradayiz",
@@ -189,97 +180,56 @@
       "live": "",
       "play": "https://play.google.com/store/apps/details?id=com.namaait.bizburadayiz&hl=en",
       "repo": ""
-    }
+    },
+    "what": "An app for shared rides and roadside help such as towing, battery and tires.",
+    "role": "At Taj, I built backend APIs for ride matching, booking, live driver tracking and notifications.",
+    "ar": {
+      "category": "برمجة الخادم (Backend)",
+      "what": "تطبيق للرحلات المشتركة والمساعدة على الطريق، مثل سحب السيارة والبطارية والإطارات.",
+      "role": "في Taj، بنيت واجهات API لمطابقة الرحلات والحجز وتتبع السائق مباشرة والإشعارات.",
+      "summary": "واجهات API للرحلات المشتركة والمساعدة على الطريق في Taj: مطابقة الرحلات والحجز، وربط العملاء بمقدمي خدمات السحب والبطاريات والإطارات.",
+      "description": "Biz Buradayız (ومعناها «نحن هنا») تطبيق على Google Play يجمع بين الرحلات المشتركة والمساعدة على الطريق، ويربط العملاء بالسائقين وبمقدمي خدمات السحب والبطاريات والإطارات وما يرتبط بها. نفذت عمل الـ backend أثناء عملي في Taj. المنتج والعلامة التجارية ملك Biz Buradayız، وهذا العرض يوضح مساهمتي في الـ API وليس ملكية منفردة.",
+      "technical": "Laravel APIs لمطابقة الرحلات وإنشائها وحجزها وطلبات الخدمة وتحديثات الحالة وتتبع السائق المباشر والإشعارات (push) لتطبيق الهاتف."
+    },
+    "featured": false,
+    "cover": "/projects/covers/biz-buradayiz.webp"
   },
   {
-    "slug": "zr3i",
-    "title": "Zr3i: Farming SaaS",
-    "year": "2024",
+    "slug": "eot",
+    "title": "EOT: Group Game Platform",
+    "year": "Jan 2026 – Apr 2026",
     "category": "Backend",
-    "company": "Zr3i",
-    "image": "/projects/zr3i.png",
-    "summary": "Architecture work and GIS API integration for a multi-tenant farming SaaS with land analytics.",
-    "description": "Zr3i is a farming SaaS with land analytics. Working part-time and remote, I improved the architecture of its multi-tenant backend and integrated GIS APIs.",
-    "technical": "Improved the architecture of the multi-tenant Laravel backend and integrated third-party GIS APIs for land analytics.",
+    "company": "Neotrick",
+    "image": "/projects/eot.png",
+    "summary": "Backend team work at Neotrick for EOT: Arabic group/party game sessions, teams, categories and credits (iOS & Android).",
+    "description": "EOT (eot.com.sa) is a Saudi Arabic social/group game product (marketing site + App Store & Google Play). While at Neotrick I was part of the backend team building APIs for session lifecycle, teams, category packs, history, and session credits. Product and brand belong to EOT; this entry reflects my contribution on the Neotrick delivery team.",
+    "technical": "Contributed RESTful APIs for session creation/settings, team membership, game category catalogs, session history, and credit/balance flows for mobile clients. Auth, validation, and data models keep multi-player session state consistent across devices.",
     "stack": [
       "Laravel",
-      "GIS",
-      "Multi-tenancy"
+      "APIs",
+      "Mobile",
+      "Sessions",
+      "PostgreSQL"
     ],
     "links": {
-      "live": "https://zr3i.com",
+      "live": "https://eot.com.sa/",
       "play": "",
       "repo": ""
-    }
-  },
-  {
-    "slug": "creative-minds",
-    "title": "Golden Host",
-    "year": "2023",
-    "category": "Backend",
-    "company": "Creative Minds",
-    "image": "/projects/golden-host-mobile.png",
-    "summary": "Backend for Golden Host (web + mobile) while at Creative Minds: Saudi short-stay and property booking.",
-    "description": "Golden Host is a Saudi short-stay platform for apartments, chalets, villas, and more (website + Google Play app). I contributed as a backend team member at Creative Minds. Product and brand belong to the company; this entry reflects my role on the team, not sole ownership.",
-    "technical": "Server-side features for booking and real-estate flows, plus chunked video upload, for the web and mobile clients. Laravel APIs for the product's clients and operators.",
-    "stack": [
-      "Laravel",
-      "APIs",
-      "Booking",
-      "Chunked upload",
-      "Mobile"
-    ],
-    "links": {
-      "live": "https://goldenhost.co/",
-      "play": "https://play.google.com/store/apps/details?id=com.cemsit.golden_host&hl=en",
-      "repo": ""
-    }
-  },
-  {
-    "slug": "cardnet",
-    "title": "Cardnet",
-    "year": "2023",
-    "category": "Backend",
-    "company": "7lsoft (Contract)",
-    "image": "/projects/cardnet.png",
-    "summary": "Bug fixing and maintenance on the Cardnet e-commerce backend (via 7lsoft, contract) for digital cards and electronics.",
-    "description": "Cardnet is a shopping platform (web store and Google Play app) for digital cards and electronics. My role was bug fixing and maintenance on the existing backend, on contract via 7lsoft. Product and brand belong to the merchant; this entry reflects my contribution as a contractor.",
-    "technical": "Bug fixes and maintenance on the existing Laravel backend that serves the Cardnet web store and Android app.",
-    "stack": [
-      "Laravel",
-      "E-commerce",
-      "Maintenance",
-      "APIs",
-      "Mobile"
-    ],
-    "links": {
-      "live": "https://cardnet.sa/ar",
-      "play": "https://play.google.com/store/apps/details?id=sa.hl.cardnet&hl=en",
-      "repo": ""
-    }
-  },
-  {
-    "slug": "efatorh",
-    "title": "eFatorh: POS & E-Invoicing",
-    "year": "2023",
-    "category": "Backend",
-    "company": "7lsoft (Contract)",
-    "image": "/projects/efatorh-mobile.png",
-    "summary": "ZATCA-compliant POS, accounting and e-invoicing platform (web and Android). Bug fixing and maintenance via 7lsoft.",
-    "description": "eFatorh (إي فاتورة) is a point-of-sale, accounting and ZATCA-compliant e-invoicing platform (web app and Google Play) for retail shops, supermarkets, pharmacies and restaurants. My role was bug fixing and maintenance on the existing backend, on contract via 7lsoft. Product and brand belong to 7lsoft; this entry reflects my contribution as a contractor.",
-    "technical": "Bug fixes and maintenance on the existing Laravel backend. The product covers POS checkout, product catalogs, ZATCA-compliant e-invoicing, expense and revenue tracking, tax returns and financial reports for the web dashboard and Android app.",
-    "stack": [
-      "Laravel",
-      "Maintenance",
-      "E-invoicing",
-      "ZATCA",
-      "POS"
-    ],
-    "links": {
-      "live": "https://web.efatorh.com/",
-      "play": "https://play.google.com/store/apps/details?id=com.hlsoft.efatorh&hl=en",
-      "repo": ""
-    }
+    },
+    "what": "A Saudi group party game for iOS and Android.",
+    "role": "With the Neotrick backend team, I built APIs for game sessions, teams, categories and credits.",
+    "ar": {
+      "title": "EOT: منصة ألعاب جماعية",
+      "year": "يناير 2026 – أبريل 2026",
+      "category": "برمجة الخادم (Backend)",
+      "what": "لعبة جماعية سعودية على iOS وأندرويد.",
+      "role": "ضمن فريق الـ backend في Neotrick، بنيت واجهات API لجلسات اللعب والفرق والأقسام والرصيد.",
+      "summary": "عمل ضمن فريق الـ backend في Neotrick لـ EOT: جلسات ألعاب جماعية عربية وفرق وأقسام ورصيد (iOS وأندرويد).",
+      "description": "EOT (eot.com.sa) منتج سعودي للألعاب الاجتماعية الجماعية (موقع تسويقي وتطبيق على App Store وGoogle Play). أثناء عملي في Neotrick كنت ضمن فريق الـ backend الذي بنى واجهات API لدورة حياة الجلسة والفرق وحزم الأقسام والسجل ورصيد الجلسات. المنتج والعلامة التجارية ملك EOT، وهذا العرض يوضح مساهمتي ضمن فريق Neotrick.",
+      "technical": "ساهمت في RESTful APIs لإنشاء الجلسات وإعداداتها، وعضوية الفرق، وأقسام اللعبة، وسجل الجلسات، والرصيد لتطبيقات الهاتف. ويحافظ التحقق من الهوية والبيانات ونماذج البيانات على اتساق حالة الجلسة متعددة اللاعبين بين الأجهزة."
+    },
+    "featured": false,
+    "cover": "/projects/covers/eot.webp"
   },
   {
     "slug": "jiovaniaff",
@@ -302,6 +252,234 @@
       "live": "",
       "play": "",
       "repo": ""
-    }
+    },
+    "what": "An affiliate marketing platform and several online stores.",
+    "role": "At Nullissues International, I led the backend work.",
+    "ar": {
+      "title": "Jiovaniaff: منصة تسويق بالعمولة ومتاجر",
+      "category": "برمجة الخادم (Backend)",
+      "what": "منصة للتسويق بالعمولة وعدة متاجر إلكترونية.",
+      "role": "في Nullissues International، قدت العمل على الـ backend.",
+      "summary": "النسخة الثانية من منصة التسويق بالعمولة (SaaS) وتطبيقات تجارة إلكترونية (Kayan وJiovaniaff v1 وEgygomla) في Nullissues.",
+      "description": "في Nullissues International قدت العمل على الـ backend لمنصة Jiovaniaff SaaS v2 (تسويق بالعمولة) ولتطبيقات تجارة إلكترونية منها Kayan وJiovaniaff v1 وEgygomla.",
+      "technical": "Laravel متعدد العملاء (multi-tenant) ببنية HMVC مخصصة، مع Redis للتخزين المؤقت والطوابير، وDocker، وLaravel Octane. تحسين واجهات API لتطبيقات React/Flutter باستخدام SQL مباشر بدل Eloquent، ونمط State لمسار الطلبات. ميزات لحظية عبر Ratchet WebSockets على PostgreSQL."
+    },
+    "featured": false,
+    "cover": "/projects/covers/jiovaniaff.webp"
+  },
+  {
+    "slug": "carspot",
+    "title": "CarSpot",
+    "year": "2023–2024",
+    "category": "Backend",
+    "company": "MMB Technology",
+    "image": "/projects/car-spot-mobile.png",
+    "summary": "Automotive marketplace backend at MMB: cars, trucks, plates, parts, rentals and services on Google Play.",
+    "description": "CarSpot is a mobile automotive marketplace on Google Play for buying/selling cars and trucks, premium numbers, license plates, spare parts, rentals, and car services. I contributed backend APIs for marketplace flows while at MMB Technology. Product and brand belong to the client; this entry reflects my role on the team.",
+    "technical": "Laravel RESTful APIs, schemas and inventory-oriented modules powering the CarSpot mobile clients: listings, categories and buyer/seller communication paths.",
+    "stack": [
+      "Laravel",
+      "APIs",
+      "Marketplace",
+      "Mobile"
+    ],
+    "links": {
+      "live": "",
+      "play": "https://play.google.com/store/apps/details?id=com.application.carspot&hl=en",
+      "repo": ""
+    },
+    "what": "A mobile marketplace to buy, sell and rent cars, number plates and spare parts.",
+    "role": "At MMB Technology, I built backend APIs for the marketplace.",
+    "ar": {
+      "category": "برمجة الخادم (Backend)",
+      "what": "سوق على الهاتف لبيع وشراء وتأجير السيارات ولوحات الأرقام وقطع الغيار.",
+      "role": "في MMB Technology، بنيت واجهات API الخاصة بالسوق.",
+      "summary": "الـ backend لسوق سيارات في MMB: سيارات وشاحنات ولوحات وقطع غيار وتأجير وخدمات، على Google Play.",
+      "description": "CarSpot سوق سيارات على الهاتف متاح على Google Play لبيع وشراء السيارات والشاحنات والأرقام المميزة ولوحات السيارات وقطع الغيار والتأجير وخدمات السيارات. ساهمت في واجهات الـ backend لعمليات السوق أثناء عملي في MMB Technology. المنتج والعلامة التجارية ملك العميل، وهذا العرض يوضح دوري ضمن الفريق.",
+      "technical": "Laravel RESTful APIs وقواعد بيانات ووحدات للمخزون تشغّل تطبيقات CarSpot: الإعلانات والأقسام ووسائل التواصل بين البائع والمشتري."
+    },
+    "featured": false,
+    "cover": "/projects/covers/carspot.webp"
+  },
+  {
+    "slug": "efatorh",
+    "title": "eFatorh: POS & E-Invoicing",
+    "year": "2023",
+    "category": "Backend",
+    "company": "7lsoft (Contract)",
+    "image": "/projects/efatorh-mobile.png",
+    "summary": "ZATCA-compliant POS, accounting and e-invoicing platform (web and Android). Bug fixing and maintenance via 7lsoft.",
+    "description": "eFatorh (إي فاتورة) is a point-of-sale, accounting and ZATCA-compliant e-invoicing platform (web app and Google Play) for retail shops, supermarkets, pharmacies and restaurants. My role was bug fixing and maintenance on the existing backend, on contract via 7lsoft. Product and brand belong to 7lsoft; this entry reflects my contribution as a contractor.",
+    "technical": "Bug fixes and maintenance on the existing Laravel backend. The product covers POS checkout, product catalogs, ZATCA-compliant e-invoicing, expense and revenue tracking, tax returns and financial reports for the web dashboard and Android app.",
+    "stack": [
+      "Laravel",
+      "Maintenance",
+      "E-invoicing",
+      "ZATCA",
+      "POS"
+    ],
+    "links": {
+      "live": "https://web.efatorh.com/",
+      "play": "https://play.google.com/store/apps/details?id=com.hlsoft.efatorh&hl=en",
+      "repo": ""
+    },
+    "what": "Point of sale, accounting and e-invoicing (ZATCA) for shops, pharmacies and restaurants.",
+    "role": "On contract through 7lsoft, I fixed bugs and maintained the backend.",
+    "ar": {
+      "title": "eFatorh: نقاط البيع والفوترة الإلكترونية",
+      "category": "برمجة الخادم (Backend)",
+      "company": "7lsoft (تعاقد)",
+      "what": "نقاط بيع ومحاسبة وفوترة إلكترونية (ZATCA) للمحلات والصيدليات والمطاعم.",
+      "role": "بالتعاقد من خلال 7lsoft، أصلحت الأخطاء وتوليت صيانة الـ backend.",
+      "summary": "منصة نقاط بيع ومحاسبة وفوترة إلكترونية متوافقة مع ZATCA (ويب وأندرويد). إصلاح أخطاء وصيانة عبر 7lsoft.",
+      "description": "eFatorh (إي فاتورة) منصة لنقاط البيع والمحاسبة والفوترة الإلكترونية المتوافقة مع ZATCA (تطبيق ويب وعلى Google Play) لمحلات التجزئة والسوبر ماركت والصيدليات والمطاعم. كان دوري إصلاح الأخطاء وصيانة الـ backend القائم، بالتعاقد من خلال 7lsoft. المنتج والعلامة التجارية ملك 7lsoft، وهذا العرض يوضح مساهمتي كمتعاقد.",
+      "technical": "إصلاح أخطاء وصيانة الـ backend القائم المبني بـ Laravel. يشمل المنتج البيع على نقطة البيع، ودليل المنتجات، والفوترة الإلكترونية المتوافقة مع ZATCA، ومتابعة المصروفات والإيرادات، والإقرارات الضريبية، والتقارير المالية للوحة الويب وتطبيق أندرويد."
+    },
+    "featured": false,
+    "cover": "/projects/covers/efatorh.webp"
+  },
+  {
+    "slug": "cardnet",
+    "title": "Cardnet",
+    "year": "2023",
+    "category": "Backend",
+    "company": "7lsoft (Contract)",
+    "image": "/projects/cardnet.png",
+    "summary": "Bug fixing and maintenance on the Cardnet e-commerce backend (via 7lsoft, contract) for digital cards and electronics.",
+    "description": "Cardnet is a shopping platform (web store and Google Play app) for digital cards and electronics. My role was bug fixing and maintenance on the existing backend, on contract via 7lsoft. Product and brand belong to the merchant; this entry reflects my contribution as a contractor.",
+    "technical": "Bug fixes and maintenance on the existing Laravel backend that serves the Cardnet web store and Android app.",
+    "stack": [
+      "Laravel",
+      "E-commerce",
+      "Maintenance",
+      "APIs",
+      "Mobile"
+    ],
+    "links": {
+      "live": "https://cardnet.sa/ar",
+      "play": "https://play.google.com/store/apps/details?id=sa.hl.cardnet&hl=en",
+      "repo": ""
+    },
+    "what": "An online store for digital cards and electronics: a website and an Android app.",
+    "role": "On contract through 7lsoft, I fixed bugs and maintained the backend.",
+    "ar": {
+      "category": "برمجة الخادم (Backend)",
+      "company": "7lsoft (تعاقد)",
+      "what": "متجر إلكتروني للبطاقات الرقمية والإلكترونيات: موقع وتطبيق أندرويد.",
+      "role": "بالتعاقد من خلال 7lsoft، أصلحت الأخطاء وتوليت صيانة الـ backend.",
+      "summary": "إصلاح أخطاء وصيانة الـ backend لمتجر Cardnet للبطاقات الرقمية والإلكترونيات (تعاقد عبر 7lsoft).",
+      "description": "Cardnet منصة تسوق (متجر على الويب وتطبيق على Google Play) للبطاقات الرقمية والإلكترونيات. كان دوري إصلاح الأخطاء وصيانة الـ backend القائم، بالتعاقد من خلال 7lsoft. المنتج والعلامة التجارية ملك التاجر، وهذا العرض يوضح مساهمتي كمتعاقد.",
+      "technical": "إصلاح أخطاء وصيانة الـ backend القائم المبني بـ Laravel والذي يخدم متجر Cardnet على الويب وتطبيق أندرويد."
+    },
+    "featured": false,
+    "cover": "/projects/covers/cardnet.webp"
+  },
+  {
+    "slug": "kkf-careers",
+    "title": "King Khalid Foundation: Careers",
+    "year": "Jan 2026 – Apr 2026",
+    "category": "Backend",
+    "company": "Neotrick",
+    "image": "/projects/kkf-careers.png",
+    "summary": "Backend team work at Neotrick for the King Khalid Foundation careers portal: jobs, applications and foundation web services.",
+    "description": "King Khalid Foundation careers (careers.kkf.org.sa) is the foundation’s hiring and careers surface within the broader KKF digital presence. At Neotrick I was part of the backend team supporting careers/job flows and related APIs for the foundation’s web products. Product and brand belong to King Khalid Foundation; this entry reflects my role on the Neotrick team.",
+    "technical": "Contributed server-side APIs and integrations for careers listings, applicant flows, and content-backed foundation pages consumed by the Arabic/English web clients. Focused on reliable CRUD, validation, and admin-facing data for hiring content.",
+    "stack": [
+      "Laravel",
+      "APIs",
+      "CMS",
+      "Careers",
+      "PostgreSQL"
+    ],
+    "links": {
+      "live": "https://careers.kkf.org.sa/",
+      "play": "",
+      "repo": ""
+    },
+    "what": "The careers website of the King Khalid Foundation: jobs and applications.",
+    "role": "With the Neotrick backend team, I worked on the job and application APIs.",
+    "ar": {
+      "title": "مؤسسة الملك خالد: التوظيف",
+      "year": "يناير 2026 – أبريل 2026",
+      "category": "برمجة الخادم (Backend)",
+      "what": "موقع التوظيف لمؤسسة الملك خالد: الوظائف وطلبات التقديم.",
+      "role": "ضمن فريق الـ backend في Neotrick، عملت على واجهات API للوظائف وطلبات التقديم.",
+      "summary": "عمل ضمن فريق الـ backend في Neotrick لبوابة التوظيف بمؤسسة الملك خالد: الوظائف وطلبات التقديم وخدمات الويب للمؤسسة.",
+      "description": "موقع التوظيف بمؤسسة الملك خالد (careers.kkf.org.sa) هو واجهة التوظيف ضمن الحضور الرقمي للمؤسسة. كنت في Neotrick ضمن فريق الـ backend الذي دعم مسارات الوظائف وواجهات API المرتبطة بها لمنتجات المؤسسة على الويب. المنتج والعلامة التجارية ملك مؤسسة الملك خالد، وهذا العرض يوضح دوري ضمن فريق Neotrick.",
+      "technical": "ساهمت في واجهات API وتكاملات من جهة الخادم لقوائم الوظائف ومسار المتقدمين وصفحات المؤسسة المعتمدة على المحتوى، والتي تستخدمها واجهات الويب بالعربية والإنجليزية. مع التركيز على عمليات بيانات موثوقة، والتحقق من المدخلات، وبيانات الإدارة لمحتوى التوظيف."
+    },
+    "featured": false,
+    "cover": "/projects/covers/kkf-careers.webp"
+  },
+  {
+    "slug": "zr3i",
+    "title": "Zr3i: Farming SaaS",
+    "year": "2024",
+    "category": "Backend",
+    "company": "Zr3i",
+    "image": "/projects/zr3i.png",
+    "summary": "Architecture work and GIS API integration for a multi-tenant farming SaaS with land analytics.",
+    "description": "Zr3i is a farming SaaS with land analytics. Working part-time and remote, I improved the architecture of its multi-tenant backend and integrated GIS APIs.",
+    "technical": "Improved the architecture of the multi-tenant Laravel backend and integrated third-party GIS APIs for land analytics.",
+    "stack": [
+      "Laravel",
+      "GIS",
+      "Multi-tenancy"
+    ],
+    "links": {
+      "live": "https://zr3i.com",
+      "play": "",
+      "repo": ""
+    },
+    "what": "Online software for farming with land analytics.",
+    "role": "I improved the backend architecture and connected map (GIS) services.",
+    "ar": {
+      "title": "Zr3i: برنامج للزراعة",
+      "category": "برمجة الخادم (Backend)",
+      "what": "برنامج زراعي على الإنترنت مع تحليلات للأراضي.",
+      "role": "حسّنت بنية الـ backend وربطت خدمات الخرائط (GIS).",
+      "summary": "تحسين البنية وربط واجهات GIS لمنصة زراعية (SaaS) متعددة العملاء مع تحليلات للأراضي.",
+      "description": "Zr3i منصة زراعية (SaaS) مع تحليلات للأراضي. عملت بدوام جزئي عن بُعد، وحسّنت بنية الـ backend متعدد العملاء (multi-tenant) وربطت واجهات GIS.",
+      "technical": "تحسين بنية الـ backend المبني بـ Laravel متعدد العملاء، وربط واجهات GIS من جهات خارجية لتحليلات الأراضي."
+    },
+    "featured": false,
+    "cover": "/projects/covers/zr3i.webp"
+  },
+  {
+    "slug": "agentic-workflow",
+    "title": "Agentic Workflow",
+    "year": "2026",
+    "category": "Tooling",
+    "company": "",
+    "image": "/projects/agentic-workflow.png",
+    "pageImage": "/projects/agentic-workflow-diagram.jpg",
+    "summary": "Rules, subagents, skills and safety hooks that let AI coding tools build each feature through one planned and reviewed workflow. I used it to build Wanas.",
+    "description": "Agentic Workflow is a starter workspace for building software with AI coding tools from one source of truth: the same rules file is shared by Claude Code, Codex, Cursor and Antigravity. I designed the workflow and its steps. The skill files were written with AI help and reviewed by me.",
+    "technical": "Every feature goes through five phases. A read-only planner writes a plan and waits for approval. The build stays inside the approved scope on a feature branch. Targeted tests and independent code and UI reviewer subagents check the work. A docs checker keeps the project map up to date, and lessons from each feature feed the next plan.\n\nPreToolUse hooks in safety-guard.py block destructive database commands, risky git commands, reading .env files and unscoped full test suites, and ask before commits and pushes. The repo bundles 17 skills for planning, Laravel, React, mobile UI and testing. 15 of them come from open-source projects and are credited with their licenses.",
+    "stack": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Subagents",
+      "Python"
+    ],
+    "links": {
+      "live": "",
+      "play": "",
+      "repo": "https://github.com/Isayama3/Agentic-Workflow"
+    },
+    "what": "A setup that makes AI coding tools build software in one planned and reviewed way.",
+    "role": "I designed the workflow and used it to build Wanas. The skill files were written with AI help and reviewed by me.",
+    "ar": {
+      "title": "Agentic Workflow: طريقة عمل مع الذكاء الاصطناعي",
+      "category": "أدوات للمبرمجين",
+      "what": "إعداد يجعل أدوات البرمجة بالذكاء الاصطناعي تبني البرامج بطريقة واحدة مخططة ومُراجَعة.",
+      "role": "صممت طريقة العمل واستخدمتها لبناء ونس. كُتبت ملفات المهارات (skills) بمساعدة الذكاء الاصطناعي وراجعتها بنفسي.",
+      "summary": "قواعد ووكلاء فرعيون ومهارات وأدوات أمان تجعل أدوات البرمجة بالذكاء الاصطناعي تبني كل ميزة من خلال مسار واحد مخطط ومُراجَع. استخدمتها لبناء ونس.",
+      "description": "Agentic Workflow مساحة عمل أولية لبناء البرمجيات بأدوات البرمجة بالذكاء الاصطناعي من مصدر واحد للحقيقة: ملف القواعد نفسه تشترك فيه Claude Code وCodex وCursor وAntigravity. صممت طريقة العمل وخطواتها. كُتبت ملفات المهارات (skills) بمساعدة الذكاء الاصطناعي وراجعتها بنفسي.",
+      "technical": "تمر كل ميزة بخمس مراحل. يكتب مخطِّط للقراءة فقط خطة وينتظر الموافقة. يبقى التنفيذ داخل النطاق المعتمد على فرع مستقل. تفحص العمل اختبارات محددة ووكلاء مراجعة مستقلون للكود والواجهة. ويحافظ مدقق التوثيق على تحديث خريطة المشروع، وتُغذّي دروس كل ميزة الخطة التالية.\n\nتمنع أدوات PreToolUse في safety-guard.py أوامر قواعد البيانات المدمِّرة، وأوامر git الخطرة، وقراءة ملفات .env، وتشغيل كل الاختبارات بلا تحديد، وتطلب الموافقة قبل الـ commit والـ push. يضم المستودع 17 مهارة للتخطيط وLaravel وReact وتصميم واجهات الهاتف والاختبار، منها 15 من مشاريع مفتوحة المصدر مع ذكر تراخيصها."
+    },
+    "featured": false,
+    "cover": "/projects/covers/agentic-workflow.webp"
   }
 ]

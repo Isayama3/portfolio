@@ -3,50 +3,14 @@
   "fullName": "Ahmed Ismail Ahmed",
   "brand": "Ahmed Ismail",
   "role": "Senior Backend Engineer",
-  "typedRoles": [
-    "Senior Backend Engineer",
-    "Laravel & Node.js",
-    "APIs & Integrations"
-  ],
   "tagline": "Senior backend engineer building scalable APIs, queues and systems for real traffic.",
   "location": "Dokki, Giza, Egypt",
-  "availability": "Open to Backend Roles",
+  "availability": "Open to freelance work and backend roles",
   "cv": "/cv.pdf",
   "photo": "/images/profile.jpg",
   "phone": "+20 10 6643 6323",
-  "intro": "Senior backend engineer building APIs, data pipelines, integrations and the infrastructure that keeps products fast and reliable.",
-  "aiNote": "Currently building Wanas on my own with AI coding agents and my own agentic workflow.",
+  "intro": "You get a backend that handles your data, payments, search and links to other services, from an engineer with 5 years of experience.",
   "about": "Senior backend engineer with 5 years of experience building APIs, search and third-party integrations for booking, ride-sharing, e-commerce and multi-tenant SaaS products. Works with Laravel, Node.js, TypeScript and PostgreSQL, with a focus on performance, queues and real-time features.",
-  "aboutPillars": [
-    {
-      "title": "The Vision",
-      "body": "I don't just write endpoints. I build backend systems that stay up under traffic. Clear domains, pragmatic designs, and APIs clients can trust.",
-      "tags": [
-        "Problem Solver",
-        "Reliable",
-        "Detail Oriented"
-      ]
-    },
-    {
-      "title": "API Craft",
-      "body": "REST APIs for web and mobile clients, OpenAPI docs, modular integrations, and multi-tenant product backends.",
-      "tags": [
-        "REST",
-        "OpenAPI",
-        "Multi-tenancy"
-      ]
-    },
-    {
-      "title": "Backend Architecture",
-      "body": "Queues, WebSockets, Redis caching, streaming pipelines, Docker and CI/CD: the layer that makes high-traffic products feel instant.",
-      "tags": [
-        "Laravel",
-        "Redis",
-        "PostgreSQL",
-        "WebSockets"
-      ]
-    }
-  ],
   "links": {
     "email": "ahmed.ismail11199@gmail.com",
     "github": "https://github.com/isayama3",
@@ -54,58 +18,20 @@
     "whatsapp": "https://wa.me/201066436323",
     "website": ""
   },
-  "stats": [
-    {
-      "value": 5,
-      "suffix": "",
-      "label": "Experience"
-    },
-    {
-      "value": 13,
-      "suffix": "",
-      "label": "Projects"
-    },
-    {
-      "value": 10,
-      "suffix": "",
-      "label": "Integrations"
-    }
-  ],
-  "techCore": [
-    {
-      "name": "Laravel",
-      "icon": "laravel"
-    },
-    {
-      "name": "Node.js",
-      "icon": "nodedotjs"
-    },
-    {
-      "name": "TypeScript",
-      "icon": "typescript"
-    },
-    {
-      "name": "PHP",
-      "icon": "php"
-    },
-    {
-      "name": "PostgreSQL",
-      "icon": "postgresql"
-    },
-    {
-      "name": "Redis",
-      "icon": "redis"
-    },
-    {
-      "name": "RabbitMQ",
-      "icon": "rabbitmq"
-    },
-    {
-      "name": "Docker",
-      "icon": "docker"
-    }
-  ],
   "techGroups": [
+    {
+      "title": "Core",
+      "items": [
+        "Laravel",
+        "Node.js",
+        "TypeScript",
+        "PHP",
+        "PostgreSQL",
+        "Redis",
+        "RabbitMQ",
+        "Docker"
+      ]
+    },
     {
       "title": "Languages",
       "items": [
@@ -195,7 +121,7 @@
   "services": [
     {
       "title": "Backend & API",
-      "body": "Robust server-side logic, database design, and secure API integration for web and mobile products.",
+      "body": "The server side of your website or app: data, accounts and security.",
       "points": [
         "RESTful APIs",
         "Database modeling",
@@ -205,7 +131,7 @@
     },
     {
       "title": "Queues & Realtime",
-      "body": "Job workers, WebSockets, and data pipelines for products that update live.",
+      "body": "Features that update live, and heavy tasks that run in the background.",
       "points": [
         "Horizon / queues",
         "Live pricing & presence",
@@ -215,7 +141,7 @@
     },
     {
       "title": "Product backends",
-      "body": "Multi-tenant SaaS and commerce backends from architecture to production.",
+      "body": "The system behind a subscription service (SaaS) or an online store, from design to launch.",
       "points": [
         "Multi-tenancy",
         "Order workflows",
@@ -225,7 +151,7 @@
     },
     {
       "title": "Integrations",
-      "body": "Payment gateways, accounting and hotel APIs for checkout, hotel mapping, search, rates and booking flows.",
+      "body": "Connecting your product to payment, accounting and hotel services.",
       "points": [
         "Payments: Stripe, PayTabs, PayFort, Paymob, Tabby, Tamara",
         "Accounting: Zoho Books",
@@ -441,5 +367,364 @@
   "languages": [
     "Arabic",
     "English (B2)"
-  ]
+  ],
+  "headline": "I build the engine behind your website or app",
+  "ar": {
+    "name": "أحمد إسماعيل",
+    "fullName": "أحمد إسماعيل أحمد",
+    "brand": "أحمد إسماعيل",
+    "role": "مهندس Backend أول",
+    "location": "الدقي، الجيزة، مصر",
+    "availability": "متاح للعمل الحر ووظائف الـ Backend",
+    "tagline": "مهندس Backend أول أبني واجهات API وأنظمة تتحمل الاستخدام الحقيقي.",
+    "headline": "أبني المحرك الذي يشغّل موقعك أو تطبيقك",
+    "intro": "تحصل على نظام خلفي يتولى بياناتك والدفع والبحث والربط مع الخدمات الأخرى، من مهندس بخبرة 5 سنوات.",
+    "about": "مهندس Backend أول بخبرة 5 سنوات في بناء واجهات API والبحث والربط مع خدمات خارجية لمنتجات الحجز ومشاركة الرحلات والتجارة الإلكترونية ومنصات SaaS. أعمل بـ Laravel وNode.js وTypeScript وPostgreSQL، مع تركيز على الأداء وطوابير المهام والتحديث اللحظي.",
+    "services": [
+      {
+        "title": "الـ Backend والـ API",
+        "body": "الجزء الخلفي لموقعك أو تطبيقك: البيانات وحسابات المستخدمين والأمان.",
+        "points": [
+          "RESTful APIs",
+          "تصميم قواعد البيانات",
+          "تسجيل الدخول والأمان",
+          "نشر بـ Docker جاهز للسحابة"
+        ]
+      },
+      {
+        "title": "التحديث اللحظي والمهام في الخلفية",
+        "body": "ميزات تتحدث مباشرة أمام المستخدم، ومهام ثقيلة تعمل في الخلفية.",
+        "points": [
+          "طوابير المهام (Horizon)",
+          "أسعار وحالة اتصال مباشرة",
+          "استقبال البيانات المتدفقة",
+          "مزامنة مجدولة مع المورّدين"
+        ]
+      },
+      {
+        "title": "أنظمة المنتجات",
+        "body": "النظام الذي يقف خلف خدمة باشتراك (SaaS) أو متجر إلكتروني، من التصميم حتى الإطلاق.",
+        "points": [
+          "تعدد العملاء (Multi-tenancy)",
+          "دورة الطلبات",
+          "لوحة تحكم (Filament)",
+          "مسارات الأسواق الإلكترونية"
+        ]
+      },
+      {
+        "title": "الربط مع الخدمات",
+        "body": "ربط منتجك بخدمات الدفع والمحاسبة والفنادق.",
+        "points": [
+          "الدفع: Stripe وPayTabs وPayFort وPaymob وTabby وTamara",
+          "المحاسبة: Zoho Books",
+          "السفر: أسعار ومحتوى الفنادق من جهات خارجية"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "org": "Wanas (مشروع فردي)",
+        "meta": "منصة عربية لصحة المرأة · wanas.me",
+        "title": "مهندس منتج",
+        "years": "أغسطس 2026 – الآن",
+        "note": "منصة عربية لصحة المرأة، بنيتها وحدي بوكلاء برمجة بالذكاء الاصطناعي.",
+        "bullets": [
+          "صممت طريقة عمل لوكلاء البرمجة بالذكاء الاصطناعي (تخطيط وتنفيذ ومراجعة كود وتوثيق وفحوص أمان) واستخدمتها لبناء المنتج.",
+          "بنيت Laravel API وتطبيقات Flutter ولوحات Filament بوكلاء الذكاء الاصطناعي، مع مراجعة الكود واختبار كل ميزة بنفسي.",
+          "عملت كمهندس منتج: حددت نطاق الإصدار الأول (متابعة الدورة والمجتمع والمقالات) وأجلت الباقي لمراحل لاحقة.",
+          "بنيت خط CI/CD بـ GitHub Actions يشغّل Pint وLarastan (مستوى 8) وPest على إصدارين من PHP وينشر الـ backend."
+        ],
+        "tags": [
+          "Laravel",
+          "Flutter",
+          "Filament",
+          "AI agents"
+        ],
+        "kind": "work"
+      },
+      {
+        "org": "Hojuzat",
+        "meta": "منصة لحجز الفنادق · دوام كامل / هجين · الدقي، مصر · Hojuzat.com",
+        "title": "مهندس Backend أول",
+        "years": "ديسمبر 2024 – ديسمبر 2026",
+        "note": "منصة حجز فنادق: البحث والاستيراد والأسعار والمحتوى وواجهات الفنادق الخارجية.",
+        "bullets": [
+          "قللت وقت البحث عن الفنادق بأكثر من 90% باستخدام HTTP pooling والتخزين المؤقت وتحسين SQL وتقليل استهلاك الذاكرة، مع إرسال النتائج مباشرة على دفعات عبر Redis Pub/Sub وWebSockets (Laravel Reverb).",
+          "بنيت استيرادًا من 3 طبقات (جلب وتحويل وتخزين) لأي دولة أو مدينة أو فندق، فانخفض وقت التشغيل من ساعات إلى دقائق باستخدام RabbitMQ وHTTP pooling والتقسيم إلى دفعات وCSV COPY وقياس الأداء.",
+          "أجريت اختبارات ضغط للـ API الرئيسي مع فريقي QA وDevOps لتحديد الموارد المناسبة لكل pod.",
+          "توليت دور Scrum Master بالتناوب، وقدت فريق الـ backend وعمليات النشر لمدة 2 sprints.",
+          "استخدمت Meilisearch للبحث النصي المرن وترتيب النتائج حسب الصلة وفلاتر قوائم الفنادق.",
+          "ربطت واجهات فنادق خارجية توفر الأسعار المباشرة ومحتوى الفنادق.",
+          "بنيت طبقة المورّدين بنمطي Strategy وFactory لتسهيل إضافة مورّدين جدد.",
+          "بنيت حدود المدن والدول بـ Python وUber H3 لجلب الفنادق حسب المنطقة.",
+          "أطلقت REST API V2 بجانب V1 مع توثيق OpenAPI، فظلت التطبيقات الحالية تعمل."
+        ],
+        "tags": [
+          "Laravel",
+          "PostgreSQL",
+          "Redis",
+          "RabbitMQ",
+          "Meilisearch",
+          "Reverb",
+          "Hotel APIs"
+        ],
+        "kind": "work"
+      },
+      {
+        "org": "Neotrick",
+        "meta": "دوام جزئي",
+        "title": "مهندس برمجيات Backend",
+        "years": "يناير 2026 – أبريل 2026",
+        "note": "عمل ضمن فريق الـ backend على EOT (لعبة جماعية) وموقع التوظيف لمؤسسة الملك خالد.",
+        "bullets": [
+          "بنيت واجهات API مع الفريق لـ EOT (لعبة جماعية) وموقع التوظيف لمؤسسة الملك خالد."
+        ],
+        "tags": [
+          "Laravel",
+          "APIs",
+          "EOT",
+          "KKF"
+        ],
+        "kind": "work"
+      },
+      {
+        "org": "Taj",
+        "meta": "دوام كامل / من المكتب · الدقي، مصر",
+        "title": "مهندس برمجيات Backend",
+        "years": "أبريل 2024 – ديسمبر 2024",
+        "note": "Taj وBiz Buradayız: رحلات مشتركة ومساعدة على الطريق.",
+        "bullets": [
+          "بنيت واجهات API لمطابقة الرحلات لـ Taj وBiz Buradayız (والمساعدة على الطريق أيضًا).",
+          "كتبت REST APIs لإنشاء الرحلات وحجزها والموافقة على المستخدمين في الرحلات المشتركة.",
+          "أضفت تتبع السائق المباشر وإشعارات لحالة الحجز والموافقة على الرحلات."
+        ],
+        "tags": [
+          "Laravel",
+          "APIs",
+          "Realtime",
+          "Push",
+          "Biz Buradayız"
+        ],
+        "kind": "work"
+      },
+      {
+        "org": "ZR3i",
+        "meta": "دوام جزئي / عن بُعد",
+        "title": "مهندس برمجيات Backend",
+        "years": "مارس 2024 – يونيو 2024",
+        "note": "منصة زراعية (SaaS) متعددة العملاء مع تحليلات للأراضي.",
+        "bullets": [
+          "حسّنت بنية منصة زراعية متعددة العملاء وربطت واجهات GIS."
+        ],
+        "tags": [
+          "Laravel",
+          "Multi-tenancy",
+          "GIS"
+        ],
+        "kind": "work"
+      },
+      {
+        "org": "MMB Technology",
+        "meta": "دوام كامل / من المكتب · المعادي، مصر",
+        "title": "مهندس برمجيات Backend",
+        "years": "أكتوبر 2023 – أبريل 2024",
+        "note": "CarSpot، سوق للسيارات.",
+        "bullets": [
+          "بنيت الـ backend لسوق CarSpot: REST APIs وتصميم قاعدة البيانات وفلاتر البحث."
+        ],
+        "tags": [
+          "Laravel",
+          "APIs",
+          "Marketplace",
+          "CarSpot"
+        ],
+        "kind": "work"
+      },
+      {
+        "org": "مشاريع بالتعاقد (Creative Minds و7lsoft)",
+        "meta": "تعاقد",
+        "title": "مهندس برمجيات Backend",
+        "years": "يونيو 2023 – أكتوبر 2023",
+        "note": "Golden Host وiPluto (مع Creative Minds)، وCardnet وeFatorh (مع 7lsoft).",
+        "bullets": [
+          "Creative Minds: ‏Golden Host (الحجز ورفع الفيديو على أجزاء) وiPluto (واجهات API للتعليم الإلكتروني).",
+          "7lsoft: ‏Cardnet وeFatorh (إصلاح الأخطاء والصيانة)."
+        ],
+        "tags": [
+          "Laravel",
+          "Golden Host",
+          "iPluto",
+          "Cardnet",
+          "eFatorh"
+        ],
+        "kind": "work"
+      },
+      {
+        "org": "Nullissues International، شركة برمجيات",
+        "meta": "هجين",
+        "title": "مهندس برمجيات Backend",
+        "years": "أكتوبر 2021 – يونيو 2023",
+        "note": "قدت الـ backend لـ Jiovaniaff v1 وv2 وKayan وEgygomla.",
+        "bullets": [
+          "قدت الـ backend لـ Jiovaniaff v1 وJiovaniaff v2 (منصة تسويق بالعمولة) وKayan وEgygomla.",
+          "بنيت تطبيقات Laravel متعددة العملاء ببنية HMVC مخصصة مع Redis وDocker وOctane.",
+          "استخدمت SQL مباشرًا لتسريع الـ APIs وأضفت ميزات لحظية بـ WebSockets."
+        ],
+        "tags": [
+          "Laravel",
+          "Octane",
+          "Redis",
+          "Multi-tenant",
+          "WebSockets"
+        ],
+        "kind": "work"
+      },
+      {
+        "org": "جامعة المنصورة",
+        "meta": "تعليم",
+        "title": "بكالوريوس حاسبات ومعلومات (CS & IT)",
+        "years": "2017 – 2021",
+        "note": "أساس في علوم الحاسب، ثم تخصصت في هندسة الـ backend والأنظمة وواجهات API.",
+        "tags": [
+          "Problem Solving",
+          "CS Fundamentals"
+        ],
+        "kind": "education"
+      }
+    ],
+    "credentials": [
+      {
+        "title": "دورة ITI في الـ Back-End",
+        "org": "ITI",
+        "years": "",
+        "body": "Backend-focused training covering server-side architecture and delivery practices.",
+        "tags": [
+          "Backend",
+          "APIs",
+          "PHP"
+        ]
+      },
+      {
+        "title": "تدريب Backend",
+        "org": "Ibda3.tech",
+        "years": "",
+        "body": "Hands-on backend internship building real features in a product team environment.",
+        "tags": [
+          "Laravel",
+          "Team Delivery"
+        ]
+      },
+      {
+        "title": "بكالوريوس حاسبات ومعلومات (CS & IT)",
+        "org": "جامعة المنصورة",
+        "years": "2017 – 2021",
+        "body": "Degree in Computer Science & Information Technology.",
+        "tags": [
+          "Algorithms",
+          "Databases",
+          "Software"
+        ]
+      }
+    ],
+    "techGroups": [
+      {
+        "title": "الأساسية",
+        "items": [
+          "Laravel",
+          "Node.js",
+          "TypeScript",
+          "PHP",
+          "PostgreSQL",
+          "Redis",
+          "RabbitMQ",
+          "Docker"
+        ]
+      },
+      {
+        "title": "لغات البرمجة",
+        "items": [
+          "JavaScript",
+          "Python",
+          "Go",
+          "C#",
+          "SQL",
+          "Bash"
+        ]
+      },
+      {
+        "title": "أطر العمل",
+        "items": [
+          "Express.js",
+          "Strapi",
+          "Filament",
+          "Laravel Octane",
+          "Laravel Scout"
+        ]
+      },
+      {
+        "title": "قواعد البيانات والبحث",
+        "items": [
+          "MySQL",
+          "MongoDB",
+          "Meilisearch",
+          "Elasticsearch"
+        ]
+      },
+      {
+        "title": "الطوابير والتحديث اللحظي",
+        "items": [
+          "Laravel Horizon",
+          "Redis Pub/Sub",
+          "WebSockets",
+          "Laravel Reverb"
+        ]
+      },
+      {
+        "title": "التشغيل والنشر (DevOps)",
+        "items": [
+          "Kubernetes",
+          "Helm",
+          "GitHub Actions",
+          "GitLab CI",
+          "Git",
+          "GCP",
+          "Grafana"
+        ]
+      },
+      {
+        "title": "الاختبار",
+        "items": [
+          "Pest",
+          "PHPUnit",
+          "Postman",
+          "اختبارات الضغط"
+        ]
+      },
+      {
+        "title": "التطوير بالذكاء الاصطناعي",
+        "items": [
+          "Claude Code",
+          "Cursor",
+          "Agentic workflows",
+          "مراجعة الكود بالذكاء الاصطناعي",
+          "MCP"
+        ]
+      },
+      {
+        "title": "الربط مع الخدمات",
+        "items": [
+          "Stripe",
+          "PayTabs",
+          "PayFort",
+          "Paymob",
+          "Tabby",
+          "Tamara",
+          "Zoho Books",
+          "Hotel APIs",
+          "Uber H3",
+          "GIS APIs"
+        ]
+      }
+    ]
+  }
 }
