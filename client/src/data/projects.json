@@ -7,7 +7,7 @@
     "company": "",
     "image": "/projects/wanas.png",
     "featured": true,
-    "badge": "Solo project",
+    "badge": "Built with AI",
     "summary": "Arabic women's health platform that I planned, designed and built on my own, with help from AI coding tools: an app for mothers, an app for doctors, a clinic dashboard, an admin dashboard, the API and CI/CD.",
     "description": "Wanas (ونس) is an Arabic-first platform for women's health and motherhood, written in Egyptian Arabic. The mothers' app covers cycle tracking, pregnancy, a community and health articles. Doctors and clinics get their own app and a clinic dashboard for prescriptions, medical records, follow-up cards and consultations.\n\nI'm the only person on it and work as its product engineer: I set the first release scope (cycle tracking, community and articles) and moved the rest to later phases. I build it with AI coding agents through an agentic workflow I designed, and I review the code and test each feature myself.",
     "technical": "Laravel API with queues, scheduler and mail. Doctors can dictate a prescription by voice; Gemini turns it into a structured draft that the doctor reviews. Two Flutter apps in Arabic (RTL), one for mothers and one for doctors, with one design system. Two Filament dashboards: an admin panel for content and moderation, and a clinic portal. GitHub Actions pipeline that runs Pint, Larastan (level 8) and Pest on PHP 8.4 and 8.5, and deploys the backend.",
@@ -27,18 +27,18 @@
       "repo": ""
     },
     "what": "Arabic women's health platform: an app for mothers, an app for doctors and a clinic dashboard.",
-    "role": "I planned, designed and built all of it myself.",
+    "role": "I planned, designed and built all of it myself, using AI tools. Doctors say the prescription out loud and AI writes a draft for them to review.",
     "ar": {
       "title": "Wanas: منصة لصحة المرأة",
       "year": "أغسطس 2026 – الآن",
       "category": "مشروع فردي",
-      "badge": "مشروع فردي",
+      "badge": "مدعوم بالذكاء الاصطناعي",
       "what": "منصة عربية لصحة المرأة: تطبيق للأمهات، وتطبيق للأطباء، ولوحة تحكم للعيادات.",
-      "role": "خططت له وصممته ونفذته كله بنفسي.",
+      "role": "خططت له وصممته ونفذته بنفسي بالاستعانة بأدوات الذكاء الاصطناعي. يملي الطبيب الوصفة بصوته، فيكتبها الذكاء الاصطناعي كمسودة يراجعها الطبيب.",
       "summary": "منصة عربية لصحة المرأة خططت لها وصممتها وبنيتها وحدي بمساعدة أدوات برمجة بالذكاء الاصطناعي: تطبيق للأمهات، وتطبيق للأطباء، ولوحة تحكم للعيادات، ولوحة إدارة، والـ API، والنشر الآلي (CI/CD).",
       "description": "ونس (Wanas) منصة لصحة المرأة والأمومة، العربية فيها هي الأساس ومكتوبة بالعامية المصرية. يشمل تطبيق الأمهات متابعة الدورة الشهرية والحمل ومجتمعًا ومقالات صحية. وللأطباء والعيادات تطبيق خاص ولوحة تحكم للروشتات والسجلات الطبية وكروت المتابعة والاستشارات.\n\nأنا الشخص الوحيد الذي يعمل عليها وأتولى دور مهندس المنتج: حددت نطاق الإصدار الأول (متابعة الدورة والمجتمع والمقالات) وأجلت الباقي لمراحل لاحقة. أبنيها بوكلاء برمجة بالذكاء الاصطناعي من خلال طريقة عمل صممتها، وأراجع الكود وأختبر كل ميزة بنفسي.",
       "technical": "Laravel API مع طوابير المهام والجدولة والبريد. يستطيع الطبيب إملاء الروشتة بصوته، ويحوّلها Gemini إلى مسودة منظمة يراجعها الطبيب. تطبيقان بـ Flutter بالعربية (من اليمين لليسار)، واحد للأمهات وواحد للأطباء، بنظام تصميم واحد. لوحتان بـ Filament: لوحة إدارة للمحتوى والإشراف، وبوابة للعيادات. خط GitHub Actions يشغّل Pint وLarastan (مستوى 8) وPest على PHP 8.4 و8.5، وينشر الـ backend.",
-      "result": "تطبيقين موبايل ولوحة للعيادات ولوحة إدارة، شغل شخص واحد."
+      "result": "تطبيقان للجوال ولوحة للعيادات ولوحة إدارة، من عمل شخص واحد."
     },
     "result": "Two mobile apps, a clinic dashboard and an admin panel, by one person.",
     "cover": "/projects/covers/wanas.webp"
@@ -75,11 +75,11 @@
       "year": "ديسمبر 2024 – ديسمبر 2026",
       "category": "سفر وحجوزات",
       "what": "منصة لحجز الفنادق: موقع إلكتروني وتطبيق أندرويد.",
-      "role": "برمجت البحث عن الفنادق، وربطت الموقع بشركات الفنادق عشان الأسعار تظهر مباشرة.",
+      "role": "برمجت البحث عن الفنادق، وربطت الموقع بمزودي الفنادق لتظهر الأسعار مباشرة.",
       "summary": "منصة لحجز الفنادق (موقع وتطبيق أندرويد). بنيت استيراد الفنادق والبحث، وربطت واجهات فنادق من جهات خارجية.",
       "description": "Hojuzat منصة لحجز الفنادق لها موقع إلكتروني وتطبيق أندرويد على Google Play. بصفتي مهندس backend في الفريق، بنيت استيراد بيانات الفنادق والبحث، وربطت واجهات فنادق من جهات خارجية توفر الأسعار المباشرة ومحتوى الفنادق للموقع والتطبيق.",
       "technical": "يستخدم البحث HTTP pooling والتخزين المؤقت (caching) وتحسين استعلامات SQL، ويرسل النتائج على دفعات بشكل مباشر عبر Redis Pub/Sub وWebSockets (Laravel Reverb). ويتولى Meilisearch البحث النصي المرن وترتيب النتائج حسب الصلة وفلاتر قوائم الفنادق.\n\nاستيراد الفنادق من ثلاث طبقات (جلب وتحويل وتخزين) ويعمل على RabbitMQ مع HTTP pooling والتقسيم إلى دفعات وCSV COPY. تتصل واجهات الفنادق من خلال طبقة مورّدين مبنية بنمطي Strategy وFactory. وتسمح حدود المدن والدول المبنية بـ Python وUber H3 بجلب الفنادق حسب المنطقة. ويعمل REST API V2 بجانب V1 مع توثيق OpenAPI.",
-      "result": "وقت البحث عن الفنادق قل بأكتر من 90%."
+      "result": "انخفض وقت البحث عن الفنادق بأكثر من 90%."
     },
     "featured": true,
     "result": "Cut hotel search time by over 90%.",
@@ -113,7 +113,7 @@
       "title": "Golden Host",
       "category": "حجوزات",
       "what": "منصة سعودية لحجز الإقامة القصيرة في الشقق والشاليهات والفلل: موقع وتطبيق أندرويد.",
-      "role": "مع فريق Creative Minds، اشتغلت على الحجز وعرض العقارات ورفع الفيديوهات.",
+      "role": "ضمن فريق Creative Minds، عملت على الحجز وعرض العقارات ورفع الفيديو.",
       "summary": "الـ backend الخاص بـ Golden Host (موقع وتطبيق) أثناء عملي في Creative Minds: حجز الإقامة القصيرة والعقارات في السعودية.",
       "description": "Golden Host منصة سعودية للإقامة القصيرة في الشقق والشاليهات والفلل وغيرها (موقع وتطبيق على Google Play). شاركت كعضو في فريق الـ backend في Creative Minds. المنتج والعلامة التجارية ملك الشركة، وهذا العرض يوضح دوري ضمن الفريق وليس ملكية منفردة.",
       "technical": "ميزات من جهة الخادم لعمليات الحجز والعقارات، مع رفع الفيديو على أجزاء، للموقع والتطبيق. واجهات Laravel API لتطبيقات المنتج ومشغّليه.",
@@ -154,10 +154,12 @@
       "role": "عملت على التطبيق.",
       "summary": "لعبة هاتف عربية للفوازير والمعلومات على Google Play: مستويات متدرجة وموسوعة ومهام يومية وتحديات ولعب بدون إنترنت.",
       "description": "فوازير وحلها (Fawazir) لعبة عربية للألغاز والفوازير منشورة على Google Play من Mubdaa. عملت على التطبيق، وهو مصمم لكل الأعمار ويجمع بين رحلة مستويات منظمة، وموسوعة فوازير مقسمة، ومهام يومية، وتحديات بوقت، وإنجازات، ومتجر مكافآت داخل اللعبة، مع دعم كامل للعب بدون إنترنت.",
-      "technical": "خريطة مستويات متدرجة ونظام لفتح الفصول، ومكتبة مقسمة للفوازير والمعلومات، ومتابعة المهام اليومية، وإنجازات، وعملة ومتجر داخل اللعبة، وحفظ محلي للعب بسلاسة بدون إنترنت على أندرويد."
+      "technical": "خريطة مستويات متدرجة ونظام لفتح الفصول، ومكتبة مقسمة للفوازير والمعلومات، ومتابعة المهام اليومية، وإنجازات، وعملة ومتجر داخل اللعبة، وحفظ محلي للعب بسلاسة بدون إنترنت على أندرويد.",
+      "result": "أكثر من 100 ألف تحميل على Google Play."
     },
     "featured": false,
-    "cover": "/projects/covers/fwazir.webp"
+    "cover": "/projects/covers/fwazir.webp",
+    "result": "Over 100,000 downloads on Google Play."
   },
   {
     "slug": "biz-buradayiz",
@@ -187,7 +189,7 @@
     "ar": {
       "category": "نقل ومواصلات",
       "what": "تطبيق للرحلات المشتركة والمساعدة على الطريق، مثل سحب السيارة والبطارية والإطارات.",
-      "role": "في Taj، برمجت توصيل الراكب بالرحلة المناسبة والحجز وتتبع السائق مباشرة والإشعارات.",
+      "role": "في Taj، برمجت مطابقة الركاب مع الرحلات والحجز وتتبع السائق مباشرة والإشعارات.",
       "summary": "واجهات API للرحلات المشتركة والمساعدة على الطريق في Taj: مطابقة الرحلات والحجز، وربط العملاء بمقدمي خدمات السحب والبطاريات والإطارات.",
       "description": "Biz Buradayız (ومعناها «نحن هنا») تطبيق على Google Play يجمع بين الرحلات المشتركة والمساعدة على الطريق، ويربط العملاء بالسائقين وبمقدمي خدمات السحب والبطاريات والإطارات وما يرتبط بها. نفذت عمل الـ backend أثناء عملي في Taj. المنتج والعلامة التجارية ملك Biz Buradayız، وهذا العرض يوضح مساهمتي في الـ API وليس ملكية منفردة.",
       "technical": "Laravel APIs لمطابقة الرحلات وإنشائها وحجزها وطلبات الخدمة وتحديثات الحالة وتتبع السائق المباشر والإشعارات (push) لتطبيق الهاتف."
@@ -224,7 +226,7 @@
       "year": "يناير 2026 – أبريل 2026",
       "category": "ألعاب",
       "what": "لعبة جماعية سعودية على iOS وأندرويد.",
-      "role": "مع فريق Neotrick، برمجت جلسات اللعب والفرق والأقسام والرصيد.",
+      "role": "ضمن فريق Neotrick، برمجت جلسات اللعب والفرق والأقسام والرصيد.",
       "summary": "عمل ضمن فريق الـ backend في Neotrick لـ EOT: جلسات ألعاب جماعية عربية وفرق وأقسام ورصيد (iOS وأندرويد).",
       "description": "EOT (eot.com.sa) منتج سعودي للألعاب الاجتماعية الجماعية (موقع تسويقي وتطبيق على App Store وGoogle Play). أثناء عملي في Neotrick كنت ضمن فريق الـ backend الذي بنى واجهات API لدورة حياة الجلسة والفرق وحزم الأقسام والسجل ورصيد الجلسات. المنتج والعلامة التجارية ملك EOT، وهذا العرض يوضح مساهمتي ضمن فريق Neotrick.",
       "technical": "ساهمت في RESTful APIs لإنشاء الجلسات وإعداداتها، وعضوية الفرق، وأقسام اللعبة، وسجل الجلسات، والرصيد لتطبيقات الهاتف. ويحافظ التحقق من الهوية والبيانات ونماذج البيانات على اتساق حالة الجلسة متعددة اللاعبين بين الأجهزة."
@@ -294,7 +296,7 @@
     "ar": {
       "category": "بيع وشراء",
       "what": "سوق على الهاتف لبيع وشراء وتأجير السيارات ولوحات الأرقام وقطع الغيار.",
-      "role": "في MMB Technology، برمجت النظام اللي ورا التطبيق: الإعلانات والبحث والفلاتر.",
+      "role": "في MMB Technology، برمجت النظام الذي يعمل خلف التطبيق: الإعلانات والبحث والفلاتر.",
       "summary": "الـ backend لسوق سيارات في MMB: سيارات وشاحنات ولوحات وقطع غيار وتأجير وخدمات، على Google Play.",
       "description": "CarSpot سوق سيارات على الهاتف متاح على Google Play لبيع وشراء السيارات والشاحنات والأرقام المميزة ولوحات السيارات وقطع الغيار والتأجير وخدمات السيارات. ساهمت في واجهات الـ backend لعمليات السوق أثناء عملي في MMB Technology. المنتج والعلامة التجارية ملك العميل، وهذا العرض يوضح دوري ضمن الفريق.",
       "technical": "Laravel RESTful APIs وقواعد بيانات ووحدات للمخزون تشغّل تطبيقات CarSpot: الإعلانات والأقسام ووسائل التواصل بين البائع والمشتري."
@@ -404,7 +406,7 @@
       "year": "يناير 2026 – أبريل 2026",
       "category": "توظيف",
       "what": "موقع التوظيف لمؤسسة الملك خالد: الوظائف وطلبات التقديم.",
-      "role": "مع فريق Neotrick، اشتغلت على الوظائف وطلبات التقديم.",
+      "role": "ضمن فريق Neotrick، عملت على الوظائف وطلبات التقديم.",
       "summary": "عمل ضمن فريق الـ backend في Neotrick لبوابة التوظيف بمؤسسة الملك خالد: الوظائف وطلبات التقديم وخدمات الويب للمؤسسة.",
       "description": "موقع التوظيف بمؤسسة الملك خالد (careers.kkf.org.sa) هو واجهة التوظيف ضمن الحضور الرقمي للمؤسسة. كنت في Neotrick ضمن فريق الـ backend الذي دعم مسارات الوظائف وواجهات API المرتبطة بها لمنتجات المؤسسة على الويب. المنتج والعلامة التجارية ملك مؤسسة الملك خالد، وهذا العرض يوضح دوري ضمن فريق Neotrick.",
       "technical": "ساهمت في واجهات API وتكاملات من جهة الخادم لقوائم الوظائف ومسار المتقدمين وصفحات المؤسسة المعتمدة على المحتوى، والتي تستخدمها واجهات الويب بالعربية والإنجليزية. مع التركيز على عمليات بيانات موثوقة، والتحقق من المدخلات، وبيانات الإدارة لمحتوى التوظيف."

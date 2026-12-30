@@ -9,8 +9,8 @@
   "cv": "/cv.pdf",
   "photo": "/images/profile.jpg",
   "phone": "+20 10 6643 6323",
-  "intro": "Online stores, booking platforms, mobile apps, and the dashboards to run them. 5 years of experience, and the work is right below.",
-  "about": "Full-stack developer with 5 years of experience in booking, ride-sharing, e-commerce and subscription products. I work with Laravel, React, Node.js and PostgreSQL, and I care about pages that load fast, payments that work and dashboards that are easy to use.",
+  "intro": "Online stores, booking platforms, mobile apps and dashboards, with AI features where they help your business. 5 years of experience, and the work is right below.",
+  "about": "Full-stack developer with 5 years of experience in booking, ride-sharing, e-commerce and subscription products. I work with Laravel, React, Node.js, PostgreSQL and AI tools, and I care about pages that load fast, payments that work and dashboards that are easy to use.",
   "links": {
     "email": "ahmed.ismail11199@gmail.com",
     "github": "https://github.com/isayama3",
@@ -120,6 +120,15 @@
     }
   ],
   "services": [
+    {
+      "title": "AI features",
+      "body": "I add AI to your website or app where it saves you time and effort.",
+      "points": [
+        "Voice to organized text, as in Wanas",
+        "Data prepared by AI, approved by you",
+        "AI tools to speed up development, with my own review and testing"
+      ]
+    },
     {
       "title": "Websites and online stores",
       "body": "A fast website for your business: the pages your customers see and everything behind them.",
@@ -374,23 +383,32 @@
     "role": "مطور Full-Stack",
     "location": "الدقي، الجيزة، مصر",
     "availability": "متاح لمشاريع جديدة",
-    "tagline": "مطور Full-Stack أبني مواقع وتطبيقات ولوحات تحكم.",
-    "headline": "أنفّذ لك موقعك أو تطبيقك من الفكرة لحد التشغيل",
-    "intro": "متاجر إلكترونية، منصات حجز، تطبيقات موبايل، ولوحات تحكم تدير منها شغلك بسهولة. خبرة 5 سنوات، وشغلي قدامك تحت.",
-    "about": "مطور Full-Stack بخبرة 5 سنوات في منصات الحجز ومشاركة الرحلات والمتاجر الإلكترونية وأنظمة الاشتراكات. أشتغل بـ Laravel وReact وNode.js وPostgreSQL، ويهمني إن الموقع يفتح بسرعة، والدفع يشتغل من غير مشاكل، ولوحة التحكم تكون سهلة.",
+    "tagline": "مطور Full-Stack أبني المواقع والتطبيقات ولوحات التحكم.",
+    "headline": "أنفّذ موقعك أو تطبيقك من الفكرة حتى الإطلاق",
+    "intro": "متاجر إلكترونية، ومنصات حجز، وتطبيقات جوال، ولوحات تحكم، مع ميزات ذكاء اصطناعي تخدم عملك. خبرة 5 سنوات، وهذه أعمالي أمامك.",
+    "about": "مطور Full-Stack بخبرة 5 سنوات في منصات الحجز ومشاركة الرحلات والمتاجر الإلكترونية وأنظمة الاشتراكات. أعمل بـ Laravel وReact وNode.js وPostgreSQL وأدوات الذكاء الاصطناعي، وأهتم بأن يفتح الموقع بسرعة، وأن يعمل الدفع دون مشاكل، وأن تكون لوحة التحكم سهلة.",
     "services": [
       {
+        "title": "حلول الذكاء الاصطناعي",
+        "body": "أضيف الذكاء الاصطناعي إلى موقعك أو تطبيقك حيث يوفر عليك الوقت والجهد.",
+        "points": [
+          "تحويل الصوت إلى نص منظم، كما في ونس",
+          "بيانات يجهّزها الذكاء الاصطناعي وتعتمدها أنت",
+          "أدوات ذكاء اصطناعي تسرّع التنفيذ، مع مراجعتي واختباري"
+        ]
+      },
+      {
         "title": "مواقع ومتاجر إلكترونية",
-        "body": "موقع سريع لشغلك: الصفحات اللي يشوفها عميلك، وكل اللي وراها.",
+        "body": "موقع سريع لنشاطك: الصفحات التي يراها عميلك، وكل ما يعمل خلفها.",
         "points": [
           "مواقع شركات ومتاجر",
-          "يشتغل كويس على الموبايل",
+          "متوافق مع الجوال",
           "عربي وإنجليزي"
         ]
       },
       {
-        "title": "تشغيل تطبيقات الموبايل",
-        "body": "كل اللي تطبيقك محتاجه عشان يشتغل: حسابات وطلبات وإشعارات وتحديث مباشر.",
+        "title": "أنظمة تطبيقات الجوال",
+        "body": "كل ما يحتاجه تطبيقك ليعمل: حسابات وطلبات وإشعارات وتحديث مباشر.",
         "points": [
           "التسجيل والحسابات",
           "الطلبات والحجوزات",
@@ -399,7 +417,7 @@
       },
       {
         "title": "لوحات تحكم",
-        "body": "مكان واحد تدير منه شغلك: الطلبات والعملاء والموظفين والتقارير.",
+        "body": "مكان واحد تدير منه عملك: الطلبات والعملاء والموظفون والتقارير.",
         "points": [
           "الطلبات والعملاء",
           "صلاحيات الموظفين",
@@ -408,7 +426,7 @@
       },
       {
         "title": "الدفع والربط",
-        "body": "أربط موقعك أو تطبيقك بالخدمات اللي بتستخدمها.",
+        "body": "أربط موقعك أو تطبيقك بالخدمات التي تستخدمها.",
         "points": [
           "الدفع: Stripe وPayTabs وPayFort وPaymob وTabby وTamara",
           "المحاسبة: Zoho Books",

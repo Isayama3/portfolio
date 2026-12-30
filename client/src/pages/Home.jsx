@@ -23,7 +23,7 @@ function ProjectCard({ project, lang, featured }) {
         <h3>
           <Link to={to}>{project.title}</Link>
         </h3>
-        {featured && <p className="result">{project.result}</p>}
+        {project.result && <p className="result">{project.result}</p>}
         <p>{project.what}</p>
         <p className="role">
           <strong>{t.myPart}: </strong>
