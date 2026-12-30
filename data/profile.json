@@ -626,6 +626,7 @@
         "title": "الأساسية",
         "items": [
           "Laravel",
+          "React",
           "Node.js",
           "TypeScript",
           "PHP",
