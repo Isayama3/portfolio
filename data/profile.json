@@ -2,15 +2,15 @@
   "name": "Ahmed Ismail",
   "fullName": "Ahmed Ismail Ahmed",
   "brand": "Ahmed Ismail",
-  "role": "Senior Backend Engineer",
-  "tagline": "Senior backend engineer building scalable APIs, queues and systems for real traffic.",
+  "role": "Full-Stack Developer",
+  "tagline": "Full-stack developer building websites, mobile apps and dashboards.",
   "location": "Dokki, Giza, Egypt",
-  "availability": "Open to freelance work and backend roles",
+  "availability": "Available for new projects",
   "cv": "/cv.pdf",
   "photo": "/images/profile.jpg",
   "phone": "+20 10 6643 6323",
-  "intro": "You get a backend that handles your data, payments, search and links to other services, from an engineer with 5 years of experience.",
-  "about": "Senior backend engineer with 5 years of experience building APIs, search and third-party integrations for booking, ride-sharing, e-commerce and multi-tenant SaaS products. Works with Laravel, Node.js, TypeScript and PostgreSQL, with a focus on performance, queues and real-time features.",
+  "intro": "Online stores, booking platforms, mobile apps, and the dashboards to run them. 5 years of experience, and the work is right below.",
+  "about": "Full-stack developer with 5 years of experience in booking, ride-sharing, e-commerce and subscription products. I work with Laravel, React, Node.js and PostgreSQL, and I care about pages that load fast, payments that work and dashboards that are easy to use.",
   "links": {
     "email": "ahmed.ismail11199@gmail.com",
     "github": "https://github.com/isayama3",
@@ -23,6 +23,7 @@
       "title": "Core",
       "items": [
         "Laravel",
+        "React",
         "Node.js",
         "TypeScript",
         "PHP",
@@ -120,42 +121,39 @@
   ],
   "services": [
     {
-      "title": "Backend & API",
-      "body": "The server side of your website or app: data, accounts and security.",
+      "title": "Websites and online stores",
+      "body": "A fast website for your business: the pages your customers see and everything behind them.",
       "points": [
-        "RESTful APIs",
-        "Database modeling",
-        "Auth & security",
-        "Cloud-ready Docker deploys"
+        "Company sites and online stores",
+        "Works well on phones",
+        "Arabic and English"
       ]
     },
     {
-      "title": "Queues & Realtime",
-      "body": "Features that update live, and heavy tasks that run in the background.",
+      "title": "Mobile app systems",
+      "body": "Everything your app needs to work: accounts, orders, notifications and live updates.",
       "points": [
-        "Horizon / queues",
-        "Live pricing & presence",
-        "Streaming ingest",
-        "Scheduled supplier sync"
+        "Sign-up and accounts",
+        "Orders and bookings",
+        "Notifications and live tracking"
       ]
     },
     {
-      "title": "Product backends",
-      "body": "The system behind a subscription service (SaaS) or an online store, from design to launch.",
+      "title": "Dashboards",
+      "body": "One place to run your business: orders, customers, staff and reports.",
       "points": [
-        "Multi-tenancy",
-        "Order workflows",
-        "Admin (Filament)",
-        "Marketplace flows"
+        "Orders and customers",
+        "Staff permissions",
+        "Subscriptions and plans"
       ]
     },
     {
-      "title": "Integrations",
-      "body": "Connecting your product to payment, accounting and hotel services.",
+      "title": "Payments and connections",
+      "body": "I connect your site or app to the services you already use.",
       "points": [
         "Payments: Stripe, PayTabs, PayFort, Paymob, Tabby, Tamara",
         "Accounting: Zoho Books",
-        "Travel: third-party hotel rates and content"
+        "Hotels: live prices and content"
       ]
     }
   ],
@@ -165,7 +163,7 @@
       "meta": "Arabic women's health platform · wanas.me",
       "title": "Product Engineer",
       "years": "Aug 2026 – Present",
-      "note": "Arabic women's health platform, built solo with AI coding agents.",
+      "note": "Arabic women's health platform: a mothers' app, a doctors' app and a clinic dashboard.",
       "bullets": [
         "Designed an agentic workflow for AI coding agents (planning, build, code review, docs, safety checks) and used it to build the product.",
         "Built the Laravel API, Flutter apps and Filament dashboards with AI agents, reviewing the code and testing each feature myself.",
@@ -368,56 +366,53 @@
     "Arabic",
     "English (B2)"
   ],
-  "headline": "I build the engine behind your website or app",
+  "headline": "I build your website or app, from idea to launch",
   "ar": {
     "name": "أحمد إسماعيل",
     "fullName": "أحمد إسماعيل أحمد",
     "brand": "أحمد إسماعيل",
-    "role": "مهندس Backend أول",
+    "role": "مطور Full-Stack",
     "location": "الدقي، الجيزة، مصر",
-    "availability": "متاح للعمل الحر ووظائف الـ Backend",
-    "tagline": "مهندس Backend أول أبني واجهات API وأنظمة تتحمل الاستخدام الحقيقي.",
-    "headline": "أبني المحرك الذي يشغّل موقعك أو تطبيقك",
-    "intro": "تحصل على نظام خلفي يتولى بياناتك والدفع والبحث والربط مع الخدمات الأخرى، من مهندس بخبرة 5 سنوات.",
-    "about": "مهندس Backend أول بخبرة 5 سنوات في بناء واجهات API والبحث والربط مع خدمات خارجية لمنتجات الحجز ومشاركة الرحلات والتجارة الإلكترونية ومنصات SaaS. أعمل بـ Laravel وNode.js وTypeScript وPostgreSQL، مع تركيز على الأداء وطوابير المهام والتحديث اللحظي.",
+    "availability": "متاح لمشاريع جديدة",
+    "tagline": "مطور Full-Stack أبني مواقع وتطبيقات ولوحات تحكم.",
+    "headline": "أنفّذ لك موقعك أو تطبيقك من الفكرة لحد التشغيل",
+    "intro": "متاجر إلكترونية، منصات حجز، تطبيقات موبايل، ولوحات تحكم تدير منها شغلك بسهولة. خبرة 5 سنوات، وشغلي قدامك تحت.",
+    "about": "مطور Full-Stack بخبرة 5 سنوات في منصات الحجز ومشاركة الرحلات والمتاجر الإلكترونية وأنظمة الاشتراكات. أشتغل بـ Laravel وReact وNode.js وPostgreSQL، ويهمني إن الموقع يفتح بسرعة، والدفع يشتغل من غير مشاكل، ولوحة التحكم تكون سهلة.",
     "services": [
       {
-        "title": "الـ Backend والـ API",
-        "body": "الجزء الخلفي لموقعك أو تطبيقك: البيانات وحسابات المستخدمين والأمان.",
+        "title": "مواقع ومتاجر إلكترونية",
+        "body": "موقع سريع لشغلك: الصفحات اللي يشوفها عميلك، وكل اللي وراها.",
         "points": [
-          "RESTful APIs",
-          "تصميم قواعد البيانات",
-          "تسجيل الدخول والأمان",
-          "نشر بـ Docker جاهز للسحابة"
+          "مواقع شركات ومتاجر",
+          "يشتغل كويس على الموبايل",
+          "عربي وإنجليزي"
         ]
       },
       {
-        "title": "التحديث اللحظي والمهام في الخلفية",
-        "body": "ميزات تتحدث مباشرة أمام المستخدم، ومهام ثقيلة تعمل في الخلفية.",
+        "title": "تشغيل تطبيقات الموبايل",
+        "body": "كل اللي تطبيقك محتاجه عشان يشتغل: حسابات وطلبات وإشعارات وتحديث مباشر.",
         "points": [
-          "طوابير المهام (Horizon)",
-          "أسعار وحالة اتصال مباشرة",
-          "استقبال البيانات المتدفقة",
-          "مزامنة مجدولة مع المورّدين"
+          "التسجيل والحسابات",
+          "الطلبات والحجوزات",
+          "الإشعارات والتتبع المباشر"
         ]
       },
       {
-        "title": "أنظمة المنتجات",
-        "body": "النظام الذي يقف خلف خدمة باشتراك (SaaS) أو متجر إلكتروني، من التصميم حتى الإطلاق.",
+        "title": "لوحات تحكم",
+        "body": "مكان واحد تدير منه شغلك: الطلبات والعملاء والموظفين والتقارير.",
         "points": [
-          "تعدد العملاء (Multi-tenancy)",
-          "دورة الطلبات",
-          "لوحة تحكم (Filament)",
-          "مسارات الأسواق الإلكترونية"
+          "الطلبات والعملاء",
+          "صلاحيات الموظفين",
+          "الاشتراكات والباقات"
         ]
       },
       {
-        "title": "الربط مع الخدمات",
-        "body": "ربط منتجك بخدمات الدفع والمحاسبة والفنادق.",
+        "title": "الدفع والربط",
+        "body": "أربط موقعك أو تطبيقك بالخدمات اللي بتستخدمها.",
         "points": [
           "الدفع: Stripe وPayTabs وPayFort وPaymob وTabby وTamara",
           "المحاسبة: Zoho Books",
-          "السفر: أسعار ومحتوى الفنادق من جهات خارجية"
+          "الفنادق: أسعار ومحتوى مباشر"
         ]
       }
     ],
@@ -427,7 +422,7 @@
         "meta": "منصة عربية لصحة المرأة · wanas.me",
         "title": "مهندس منتج",
         "years": "أغسطس 2026 – الآن",
-        "note": "منصة عربية لصحة المرأة، بنيتها وحدي بوكلاء برمجة بالذكاء الاصطناعي.",
+        "note": "منصة عربية لصحة المرأة: تطبيق للأمهات وتطبيق للأطباء ولوحة تحكم للعيادات.",
         "bullets": [
           "صممت طريقة عمل لوكلاء البرمجة بالذكاء الاصطناعي (تخطيط وتنفيذ ومراجعة كود وتوثيق وفحوص أمان) واستخدمتها لبناء المنتج.",
           "بنيت Laravel API وتطبيقات Flutter ولوحات Filament بوكلاء الذكاء الاصطناعي، مع مراجعة الكود واختبار كل ميزة بنفسي.",
